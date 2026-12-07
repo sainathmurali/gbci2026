@@ -7,7 +7,7 @@ Sainath Murali, Aryan Sudeep, Raghavendran Lakshminarayanan, and Nivethida Thiru
 Published in the **Proceedings of the 10th Graz Brain-Computer Interface Conference 2026: Science or Application?**, pp. **565–570**, Verlag der Technischen Universität Graz.
 
 - **Paper DOI:** [10.3217/978-3-99161-093-9-097](https://doi.org/10.3217/978-3-99161-093-9-097)
-- **Proceedings DOI:** [10.3217/978-3-99161-093-9](https://doi.org/10.3217/978-3-99161-093-9)
+- **Proceedings DOI:** [10.3217/978-3-99161-093-9](https://www.tugraz-verlag.at/en/gesamtverzeichnis/informatik-und-biomedizinische-technik/proceedings-of-the-10th-graz-brain-computer-interface-conference-2026-ebook/)
 - [Published paper PDF](paper/published-paper.pdf) · [BibTeX](paper/citation.bib) · [Poster PDF](assets/poster.pdf)
 - [Figure-to-code map](docs/CODE_MAP.md) · [Reproducibility notes](docs/REPRODUCIBILITY.md)
 
