@@ -1,0 +1,701 @@
+band,metric,run,analysis_type,category,r_value,p_value,n
+delta,left-right,1,All Subjects,All,-0.09656958253638252,0.5328973165470796,44
+delta,left-right,1,Categorized,Worsened,-0.13556731355122628,0.6910458130712094,11
+delta,left-right,1,Categorized,Improved,-0.037655502941905714,0.9027958780862732,13
+delta,left-right,1,Categorized,No Improvement,0.07206194507390566,0.7627187202949293,20
+delta,left-right,2,All Subjects,All,-0.0648762965062153,0.6756597015015142,44
+delta,left-right,2,Categorized,Worsened,0.3041765350680117,0.36312679178513474,11
+delta,left-right,2,Categorized,Improved,-0.09552974165004656,0.7562248095672256,13
+delta,left-right,2,Categorized,No Improvement,-0.12205229966373711,0.6082228030095589,20
+delta,left-right,3,All Subjects,All,-0.06271850971691315,0.6858822900572477,44
+delta,left-right,3,Categorized,Worsened,-0.09349469900084571,0.7845301314830786,11
+delta,left-right,3,Categorized,Improved,0.13486551762359517,0.6604552550997953,13
+delta,left-right,3,Categorized,No Improvement,-0.19988986176817708,0.398138278105323,20
+delta,left-right,4,All Subjects,All,0.16141422184795642,0.29520998205572185,44
+delta,left-right,4,Categorized,Worsened,0.13460011465822025,0.6931570871469936,11
+delta,left-right,4,Categorized,Improved,-0.23823537325288668,0.4331536112741333,13
+delta,left-right,4,Categorized,No Improvement,0.3625469664538261,0.11619216712319551,20
+delta,left-right,5,All Subjects,All,0.1498828729440587,0.33150399940290387,44
+delta,left-right,5,Categorized,Worsened,0.24308621740219885,0.47136814337244337,11
+delta,left-right,5,Categorized,Improved,-0.15433082318406016,0.614673581781011,13
+delta,left-right,5,Categorized,No Improvement,0.4075555524473081,0.07447951881084452,20
+delta,left-rest,1,All Subjects,All,-0.014732201759936316,0.9243829976980047,44
+delta,left-rest,1,Categorized,Worsened,-0.41137667560372115,0.2087527723615058,11
+delta,left-rest,1,Categorized,Improved,0.13179426029667,0.6677841772094999,13
+delta,left-rest,1,Categorized,No Improvement,0.20509938213342382,0.3856966821292661,20
+delta,left-rest,2,All Subjects,All,0.10035440352615221,0.516886991914254,44
+delta,left-rest,2,Categorized,Worsened,-0.2719153874092831,0.41858486228935887,11
+delta,left-rest,2,Categorized,Improved,0.3793092683163614,0.20116375574263043,13
+delta,left-rest,2,Categorized,No Improvement,0.006140996209496206,0.979500527137185,20
+delta,left-rest,3,All Subjects,All,-0.14160381595464164,0.3592031296417275,44
+delta,left-rest,3,Categorized,Worsened,-0.21503780770194514,0.5254349337887813,11
+delta,left-rest,3,Categorized,Improved,0.16296250046184416,0.5947646938559943,13
+delta,left-rest,3,Categorized,No Improvement,-0.39422722737612703,0.08543688839534856,20
+delta,left-rest,4,All Subjects,All,0.10641911086436066,0.4917431187842156,44
+delta,left-rest,4,Categorized,Worsened,0.03248968284853592,0.9244502943416011,11
+delta,left-rest,4,Categorized,Improved,-0.17175108304277875,0.5747582657392996,13
+delta,left-rest,4,Categorized,No Improvement,0.26863883501568014,0.2521095678373049,20
+delta,left-rest,5,All Subjects,All,0.025196448381566067,0.8710314423843817,44
+delta,left-rest,5,Categorized,Worsened,-0.33658091640304455,0.31149210713416303,11
+delta,left-rest,5,Categorized,Improved,-0.17471413945365305,0.5680752591134524,13
+delta,left-rest,5,Categorized,No Improvement,0.14264444335655782,0.5485524093989764,20
+delta,right-rest,1,All Subjects,All,0.06739982305170863,0.6637772417266081,44
+delta,right-rest,1,Categorized,Worsened,-0.17296519315156456,0.6110442471410837,11
+delta,right-rest,1,Categorized,Improved,0.10355263309024071,0.7363803303731928,13
+delta,right-rest,1,Categorized,No Improvement,0.14808333767934462,0.5332468270951269,20
+delta,right-rest,2,All Subjects,All,0.14634719145723982,0.3431661539691183,44
+delta,right-rest,2,Categorized,Worsened,0.08295723683673044,0.8084009066170111,11
+delta,right-rest,2,Categorized,Improved,0.5675590533326296,0.04305729240616869,13
+delta,right-rest,2,Categorized,No Improvement,-0.266365710586898,0.25629953963937935,20
+delta,right-rest,3,All Subjects,All,-0.013785080961945237,0.9292316215747815,44
+delta,right-rest,3,Categorized,Worsened,-0.009349469900084572,0.9782346955319516,11
+delta,right-rest,3,Categorized,Improved,0.41583534600608507,0.15759049744224343,13
+delta,right-rest,3,Categorized,No Improvement,-0.34663440314560867,0.13432723343231176,20
+delta,right-rest,4,All Subjects,All,0.17148475515793954,0.2656981775405422,44
+delta,right-rest,4,Categorized,Worsened,0.19957948035529205,0.5562944089422436,11
+delta,right-rest,4,Categorized,Improved,0.19114233435406025,0.5316150936415651,13
+delta,right-rest,4,Categorized,No Improvement,0.2047505160864496,0.3865230077316557,20
+delta,right-rest,5,All Subjects,All,0.2145297605059054,0.16199139382242253,44
+delta,right-rest,5,Categorized,Worsened,0.35527985620321373,0.2836253831041605,11
+delta,right-rest,5,Categorized,Improved,0.12812370226601222,0.6765788664798849,13
+delta,right-rest,5,Categorized,No Improvement,0.27509999790193296,0.24043947964502405,20
+delta,stability_left,1,All Subjects,All,0.047511350675794616,0.7594106052414055,44
+delta,stability_left,1,Categorized,Worsened,0.14024204850126856,0.6808694969306186,11
+delta,stability_left,1,Categorized,Improved,0.5930741713350149,0.03264655149282194,13
+delta,stability_left,1,Categorized,No Improvement,0.03246746975857289,0.89191233024179,20
+delta,stability_left,2,All Subjects,All,-0.16766266704583094,0.27665931600804905,44
+delta,stability_left,2,Categorized,Worsened,-0.08295723683673044,0.8084009066170111,11
+delta,stability_left,2,Categorized,Improved,-0.01966788798677429,0.9491506624053221,13
+delta,stability_left,2,Categorized,No Improvement,-0.3776712668840167,0.10065111489672858,20
+delta,stability_left,3,All Subjects,All,-0.07195667915737906,0.6425272057543606,44
+delta,stability_left,3,Categorized,Worsened,0.0,1.0,11
+delta,stability_left,3,Categorized,Improved,0.2303952592736417,0.44888394661452824,13
+delta,stability_left,3,Categorized,No Improvement,-0.3498072580943099,0.1305611241180814,20
+delta,stability_left,4,All Subjects,All,0.1731988884872984,0.2608772544902365,44
+delta,stability_left,4,Categorized,Worsened,0.29704852890089983,0.3750396722992906,11
+delta,stability_left,4,Categorized,Improved,-0.01662107255252698,0.9570207698918398,13
+delta,stability_left,4,Categorized,No Improvement,0.13239507055214034,0.5779212649909815,20
+delta,stability_left,5,All Subjects,All,-0.051040805435800966,0.7421298328791444,44
+delta,stability_left,5,Categorized,Worsened,-0.45344929015410174,0.16128320085656453,11
+delta,stability_left,5,Categorized,Improved,-0.0029119023242275503,0.9924672974535229,13
+delta,stability_left,5,Categorized,No Improvement,-0.10894273421187659,0.6475267589201141,20
+delta,stability_right,1,All Subjects,All,0.007292439871168475,0.9625286991837383,44
+delta,stability_right,1,Categorized,Worsened,0.14024204850126856,0.6808694969306186,11
+delta,stability_right,1,Categorized,Improved,0.5365909169221563,0.05867761606547289,13
+delta,stability_right,1,Categorized,No Improvement,-0.019797237657666392,0.9339765265464511,20
+delta,stability_right,2,All Subjects,All,-0.10435999625420962,0.5002084709256978,44
+delta,stability_right,2,Categorized,Worsened,-0.08295723683673044,0.8084009066170111,11
+delta,stability_right,2,Categorized,Improved,0.2556825438280658,0.39915240056337864,13
+delta,stability_right,2,Categorized,No Improvement,-0.3976295045648794,0.08253329231882775,20
+delta,stability_right,3,All Subjects,All,-0.040489164500792034,0.7941311636084396,44
+delta,stability_right,3,Categorized,Worsened,0.032723144650296,0.9239087662990642,11
+delta,stability_right,3,Categorized,Improved,0.553510561913505,0.049716206165148755,13
+delta,stability_right,3,Categorized,No Improvement,-0.42357613565161334,0.06273801337714084,20
+delta,stability_right,4,All Subjects,All,0.12513173304319455,0.41832931945039853,44
+delta,stability_right,4,Categorized,Worsened,0.32025544522128263,0.3369833435743967,11
+delta,stability_right,4,Categorized,Improved,0.08587554152138938,0.780287087823408,13
+delta,stability_right,4,Categorized,No Improvement,0.026940857379796,0.9102325590924406,20
+delta,stability_right,5,All Subjects,All,0.04340988106881239,0.7796379417522026,44
+delta,stability_right,5,Categorized,Worsened,-0.098169433950888,0.7739922758434756,11
+delta,stability_right,5,Categorized,Improved,0.05532614416032346,0.8575318692535228,13
+delta,stability_right,5,Categorized,No Improvement,-0.12932051183424198,0.5868608819592891,20
+theta,left-right,1,All Subjects,All,-0.06320114555012679,0.6835908921161501,44
+theta,left-right,1,Categorized,Worsened,0.130892578601184,0.7012682224650988,11
+theta,left-right,1,Categorized,Improved,-0.05648325441285857,0.8545804114380884,13
+theta,left-right,1,Categorized,No Improvement,0.2019318241081972,0.3932354938953039,20
+theta,left-right,2,All Subjects,All,-0.14534579327522545,0.34651452750211575,44
+theta,left-right,2,Categorized,Worsened,0.10139217835600388,0.7667472979512757,11
+theta,left-right,2,Categorized,Improved,-0.39335775973548587,0.18360400199106658,13
+theta,left-right,2,Categorized,No Improvement,-0.2049557484919359,0.3860367738965519,20
+theta,left-right,3,All Subjects,All,-0.010753806614292356,0.9447658908562192,44
+theta,left-right,3,Categorized,Worsened,0.14491678345131087,0.6707407070450806,11
+theta,left-right,3,Categorized,Improved,0.030906681122073888,0.9201619692031611,13
+theta,left-right,3,Categorized,No Improvement,-0.3006280063894409,0.19777342745818535,20
+theta,left-right,4,All Subjects,All,0.18562635512514988,0.22767213875539644,44
+theta,left-right,4,Categorized,Worsened,-0.04641383264076559,0.8922100259702148,11
+theta,left-right,4,Categorized,Improved,0.1412791166964793,0.6452407249085017,13
+theta,left-right,4,Categorized,No Improvement,0.11007264586602367,0.6441016401508648,20
+theta,left-right,5,All Subjects,All,0.03858656095005546,0.8036096048614718,44
+theta,left-right,5,Categorized,Worsened,-0.1916641329517337,0.5723702914770387,11
+theta,left-right,5,Categorized,Improved,-0.1514189208598326,0.621445925383421,13
+theta,left-right,5,Categorized,No Improvement,0.3667999972025773,0.11165840349641021,20
+theta,left-rest,1,All Subjects,All,0.004861626580778984,0.9750142129232575,44
+theta,left-rest,1,Categorized,Worsened,-0.43942508530397484,0.17628145144003646,11
+theta,left-rest,1,Categorized,Improved,-0.07531100588381143,0.8068256388808099,13
+theta,left-rest,1,Categorized,No Improvement,-0.10294563581986527,0.66581881767696,20
+theta,left-rest,2,All Subjects,All,0.022173816887460576,0.886394744347095,44
+theta,left-rest,2,Categorized,Worsened,-0.23504550437073626,0.4866036067965229,11
+theta,left-rest,2,Categorized,Improved,0.5169844842237814,0.07042876801104846,13
+theta,left-rest,2,Categorized,No Improvement,-0.23335785596085587,0.3220907980479851,20
+theta,left-rest,3,All Subjects,All,-0.2683399529660334,0.07820732308370715,44
+theta,left-rest,3,Categorized,Worsened,-0.3132072416528331,0.3483179839723448,11
+theta,left-rest,3,Categorized,Improved,0.061813362244147775,0.8410078515527663,13
+theta,left-rest,3,Categorized,No Improvement,-0.4386471966579442,0.05302233604528439,20
+theta,left-rest,4,All Subjects,All,-0.03164004437108173,0.8384431590123789,44
+theta,left-rest,4,Categorized,Worsened,-0.12995873139414368,0.7033156960255961,11
+theta,left-rest,4,Categorized,Improved,-0.09695625655640737,0.7526859052243534,13
+theta,left-rest,4,Categorized,No Improvement,0.1131516009951432,0.6348035063318951,20
+theta,left-rest,5,All Subjects,All,-0.06212724272369004,0.6886932302061126,44
+theta,left-rest,5,Categorized,Worsened,-0.15426625335139543,0.6506313597214046,11
+theta,left-rest,5,Categorized,Improved,-0.14268321388714997,0.6419265352345385,13
+theta,left-rest,5,Categorized,No Improvement,0.19280512673468805,0.4154073779225057,20
+theta,right-rest,1,All Subjects,All,0.15726625378732015,0.30795787886745357,44
+theta,right-rest,1,Categorized,Worsened,-0.27113462710245256,0.41997522516217467,11
+theta,right-rest,1,Categorized,Improved,-0.065897130148335,0.8306360809036126,13
+theta,right-rest,1,Categorized,No Improvement,0.15521034323610455,0.5134947596661301,20
+theta,right-rest,2,All Subjects,All,0.015879314029084674,0.9185141911221046,44
+theta,right-rest,2,Categorized,Worsened,-0.32261147658728506,0.33323848972062375,11
+theta,right-rest,2,Categorized,Improved,0.5591299584811549,0.0469699332191561,13
+theta,right-rest,2,Categorized,No Improvement,-0.2609923389035888,0.26637874808674306,20
+theta,right-rest,3,All Subjects,All,-0.16275056318945816,0.29117666789259056,44
+theta,right-rest,3,Categorized,Worsened,-0.28515883195257946,0.3953438669754036,11
+theta,right-rest,3,Categorized,Improved,0.553510561913505,0.049716206165148755,13
+theta,right-rest,3,Categorized,No Improvement,-0.44499290655534657,0.049293744649111695,20
+theta,right-rest,4,All Subjects,All,0.08613519980028118,0.5782499406018052,44
+theta,right-rest,4,Categorized,Worsened,-0.389876194182431,0.2358882094291578,11
+theta,right-rest,4,Categorized,Improved,0.5318743216808633,0.061367221176536826,13
+theta,right-rest,4,Categorized,No Improvement,0.26017170841060133,0.2679396805290134,20
+theta,right-rest,5,All Subjects,All,0.10971253523859052,0.4783589782566706,44
+theta,right-rest,5,Categorized,Worsened,0.018698939800169144,0.9564827059877357,11
+theta,right-rest,5,Categorized,Improved,0.5008471997671387,0.08126521757171933,13
+theta,right-rest,5,Categorized,No Improvement,0.20299401554587074,0.39069843345823674,20
+theta,stability_left,1,All Subjects,All,0.04589080848220161,0.7673845629309523,44
+theta,stability_left,1,Categorized,Worsened,0.3459303863031291,0.29737959271852976,11
+theta,stability_left,1,Categorized,Improved,0.11296650882571714,0.7132865850762509,13
+theta,stability_left,1,Categorized,No Improvement,-0.08314839816219886,0.7274556918207971,20
+theta,stability_left,2,All Subjects,All,-0.11795040015297578,0.4457388441722149,44
+theta,stability_left,2,Categorized,Worsened,-0.009217470759636717,0.9785419244865228,11
+theta,stability_left,2,Categorized,Improved,-0.11238793135299595,0.7146996747879957,13
+theta,stability_left,2,Categorized,No Improvement,-0.3170289293152417,0.17321472659768927,20
+theta,stability_left,3,All Subjects,All,-0.1095589157080255,0.4789789750151011,44
+theta,stability_left,3,Categorized,Worsened,-0.023373674750211428,0.9456158609294651,11
+theta,stability_left,3,Categorized,Improved,-0.03371637940589879,0.9129276694846847,13
+theta,stability_left,3,Categorized,No Improvement,-0.347427616882784,0.13337859840049712,20
+theta,stability_left,4,All Subjects,All,0.023283644390457433,0.8807486747815512,44
+theta,stability_left,4,Categorized,Worsened,0.32025544522128263,0.3369833435743967,11
+theta,stability_left,4,Categorized,Improved,-0.1495896529727428,0.6257144602159641,13
+theta,stability_left,4,Categorized,No Improvement,-0.07851335579254834,0.7421388988322448,20
+theta,stability_left,5,All Subjects,All,-0.06234321228124632,0.6876660073807838,44
+theta,stability_left,5,Categorized,Worsened,-0.2571104222523257,0.44532446464350384,11
+theta,stability_left,5,Categorized,Improved,-0.3639877905284438,0.22146815980536835,13
+theta,stability_left,5,Categorized,No Improvement,-0.15988717826779011,0.5007254343444718,20
+theta,stability_right,1,All Subjects,All,0.04353365620061181,0.7790253330324943,44
+theta,stability_right,1,Categorized,Worsened,0.2664598921524103,0.4283463220148128,11
+theta,stability_right,1,Categorized,Improved,0.2353468933869107,0.4389169880057322,13
+theta,stability_right,1,Categorized,No Improvement,-0.02929991173334626,0.9024066385229548,20
+theta,stability_right,2,All Subjects,All,-0.10028287508457975,0.5171873245198375,44
+theta,stability_right,2,Categorized,Worsened,0.0875659722165488,0.7979414066032969,11
+theta,stability_right,2,Categorized,Improved,-0.08710064679857187,0.777223156390307,13
+theta,stability_right,2,Categorized,No Improvement,-0.3231699255247379,0.1645807664191862,20
+theta,stability_right,3,All Subjects,All,-0.08437046934300514,0.5860895898332976,44
+theta,stability_right,3,Categorized,Worsened,0.14024204850126856,0.6808694969306186,11
+theta,stability_right,3,Categorized,Improved,0.0,1.0,13
+theta,stability_right,3,Categorized,No Improvement,-0.3775697388954456,0.10075010968358647,20
+theta,stability_right,4,All Subjects,All,0.11827519972575921,0.4444782698793308,44
+theta,stability_right,4,Categorized,Worsened,0.3388209782775889,0.30807838713282165,11
+theta,stability_right,4,Categorized,Improved,-0.041552681381317444,0.89278528875671,13
+theta,stability_right,4,Categorized,No Improvement,-0.002309216346839657,0.992290859066579,20
+theta,stability_right,5,All Subjects,All,0.03081165687802936,0.8426189579381971,44
+theta,stability_right,5,Categorized,Worsened,-0.018698939800169144,0.9564827059877357,11
+theta,stability_right,5,Categorized,Improved,-0.07279755810568876,0.8131687354594984,13
+theta,stability_right,5,Categorized,No Improvement,-0.12461794776754229,0.6006459882110238,20
+alpha,left-right,1,All Subjects,All,0.08286863489964176,0.5927985260019435,44
+alpha,left-right,1,Categorized,Worsened,0.30853250670279087,0.3559438729881089,11
+alpha,left-right,1,Categorized,Improved,0.13179426029667,0.6677841772094999,13
+alpha,left-right,1,Categorized,No Improvement,0.35318271981276844,0.12663732652074403,20
+alpha,left-right,2,All Subjects,All,0.1834704526333432,0.2332136745492913,44
+alpha,left-right,2,Categorized,Worsened,0.4009599780441972,0.22165617488371772,11
+alpha,left-right,2,Categorized,Improved,0.06743275881179758,0.8267423980311878,13
+alpha,left-right,2,Categorized,No Improvement,0.020725862207049698,0.9308865098337693,20
+alpha,left-right,3,All Subjects,All,0.037457890153139155,0.8092457230813923,44
+alpha,left-right,3,Categorized,Worsened,0.028048409700253716,0.9347573288347135,11
+alpha,left-right,3,Categorized,Improved,0.02247758627059919,0.9418967900036814,13
+alpha,left-right,3,Categorized,No Improvement,-0.14277847269155505,0.5481728705752118,20
+alpha,left-right,4,All Subjects,All,0.2773324882458473,0.06836523416060193,44
+alpha,left-right,4,Categorized,Worsened,0.3852348109183545,0.24200155520611985,11
+alpha,left-right,4,Categorized,Improved,-0.17452126180153327,0.5685093134096427,13
+alpha,left-right,4,Categorized,No Improvement,0.2209150305143272,0.34928152013701486,20
+alpha,left-right,5,All Subjects,All,0.2394382494773964,0.11748958133971638,44
+alpha,left-right,5,Categorized,Worsened,0.09349469900084571,0.7845301314830786,11
+alpha,left-right,5,Categorized,Improved,0.20383316269592855,0.5041676220637048,13
+alpha,left-right,5,Categorized,No Improvement,0.07367350371162876,0.7575629210967858,20
+alpha,left-rest,1,All Subjects,All,0.20308340126072208,0.1861187346724878,44
+alpha,left-rest,1,Categorized,Worsened,-0.023373674750211428,0.9456158609294651,11
+alpha,left-rest,1,Categorized,Improved,0.5365909169221563,0.05867761606547289,13
+alpha,left-rest,1,Categorized,No Improvement,-0.03246746975857289,0.89191233024179,20
+alpha,left-rest,2,All Subjects,All,0.18325586730862578,0.2337702450034802,44
+alpha,left-rest,2,Categorized,Worsened,0.21661056285146282,0.5223362469137172,11
+alpha,left-rest,2,Categorized,Improved,0.15453340561036943,0.6142034633686356,13
+alpha,left-rest,2,Categorized,No Improvement,0.0023028735785610775,0.9923120333102726,20
+alpha,left-rest,3,All Subjects,All,0.1250761534400581,0.41853770971375526,44
+alpha,left-rest,3,Categorized,Worsened,0.10751890385097257,0.7530204825969704,11
+alpha,left-rest,3,Categorized,Improved,0.4916971996693573,0.08789735161571025,13
+alpha,left-rest,3,Categorized,No Improvement,-0.15864274743506118,0.5041080516256512,20
+alpha,left-rest,4,All Subjects,All,0.14477284410876445,0.348439281721011,44
+alpha,left-rest,4,Categorized,Worsened,0.32489682848535917,0.3296271641934772,11
+alpha,left-rest,4,Categorized,Improved,0.1579001892490063,0.6064103882789702,13
+alpha,left-rest,4,Categorized,No Improvement,-0.080822572139388,0.7348125298931474,20
+alpha,left-rest,5,All Subjects,All,0.2551320373264861,0.09463821090259539,44
+alpha,left-rest,5,Categorized,Worsened,0.35060512125317145,0.2904575095291148,11
+alpha,left-rest,5,Categorized,Improved,0.4804638834975459,0.0965378187941503,13
+alpha,left-rest,5,Categorized,No Improvement,0.009405128133399417,0.9686086626435805,20
+alpha,right-rest,1,All Subjects,All,0.27423993576121447,0.07163266760742355,44
+alpha,right-rest,1,Categorized,Worsened,0.018698939800169144,0.9564827059877357,11
+alpha,right-rest,1,Categorized,Improved,0.5554186683931093,0.0487711281951832,13
+alpha,right-rest,1,Categorized,No Improvement,0.15837790126133114,0.5048293763699854,20
+alpha,right-rest,2,All Subjects,All,0.12474560210235885,0.4197782954600683,44
+alpha,right-rest,2,Categorized,Worsened,-0.02304367689909179,0.9463827175519286,11
+alpha,right-rest,2,Categorized,Improved,0.16296250046184416,0.5947646938559943,13
+alpha,right-rest,2,Categorized,No Improvement,-0.036078352730790214,0.8799704216159978,20
+alpha,right-rest,3,All Subjects,All,0.1341699764830167,0.3852316299379708,44
+alpha,right-rest,3,Categorized,Worsened,-0.065446289300592,0.8483863076893239,11
+alpha,right-rest,3,Categorized,Improved,0.7080439675238746,0.006765795996240827,13
+alpha,right-rest,3,Categorized,No Improvement,-0.11422277815324405,0.6315808754039403,20
+alpha,right-rest,4,All Subjects,All,0.14063035522948064,0.36254955828388213,44
+alpha,right-rest,4,Categorized,Worsened,0.1392414979222968,0.6830436220391958,11
+alpha,right-rest,4,Categorized,Improved,0.2243844794591142,0.4611286908762069,13
+alpha,right-rest,4,Categorized,No Improvement,0.038486939113994284,0.8720184391079595,20
+alpha,right-rest,5,All Subjects,All,0.21265802434041758,0.16577261310435654,44
+alpha,right-rest,5,Categorized,Worsened,0.13556731355122628,0.6910458130712094,11
+alpha,right-rest,5,Categorized,Improved,0.4629924695521806,0.11110094051459773,13
+alpha,right-rest,5,Categorized,No Improvement,0.17399487046788925,0.46316200138365626,20
+alpha,stability_left,1,All Subjects,All,0.1006945990291647,0.5154597767386895,44
+alpha,stability_left,1,Categorized,Worsened,0.5656429289551167,0.06973303231617362,11
+alpha,stability_left,1,Categorized,Improved,0.065897130148335,0.8306360809036126,13
+alpha,stability_left,1,Categorized,No Improvement,-0.11165642038923845,0.6393123343698772,20
+alpha,stability_left,2,All Subjects,All,0.05607829819280353,0.7176828358071337,44
+alpha,stability_left,2,Categorized,Worsened,0.15669700291382416,0.6454366162594958,11
+alpha,stability_left,2,Categorized,Improved,0.09833943993387147,0.7492587410794875,13
+alpha,stability_left,2,Categorized,No Improvement,-0.19574425417769162,0.4081947312034331,20
+alpha,stability_left,3,All Subjects,All,-0.00786687866414676,0.9595793624647414,44
+alpha,stability_left,3,Categorized,Worsened,0.12154310870109943,0.7218455139620288,11
+alpha,stability_left,3,Categorized,Improved,0.016858189702949396,0.9564081447890562,13
+alpha,stability_left,3,Categorized,No Improvement,-0.28238409043440893,0.22770695660927132,20
+alpha,stability_left,4,All Subjects,All,0.06756542206556053,0.6630002926673567,44
+alpha,stability_left,4,Categorized,Worsened,0.3156140619572061,0.34442530752843126,11
+alpha,stability_left,4,Categorized,Improved,0.01385089379377248,0.9641794402637196,13
+alpha,stability_left,4,Categorized,No Improvement,-0.2478558878941232,0.2920539523100328,20
+alpha,stability_left,5,All Subjects,All,-0.013246132863451873,0.9319918167294923,44
+alpha,stability_left,5,Categorized,Worsened,0.03739787960033829,0.913071826650198,11
+alpha,stability_left,5,Categorized,Improved,-0.03494282789073061,0.9097717636686966,13
+alpha,stability_left,5,Categorized,No Improvement,-0.43420341549193975,0.055758818412966184,20
+alpha,stability_right,1,All Subjects,All,0.06688419599011086,0.6661986635999413,44
+alpha,stability_right,1,Categorized,Worsened,0.425400880453848,0.1921033043972192,11
+alpha,stability_right,1,Categorized,Improved,0.16003588750309927,0.6014866311004752,13
+alpha,stability_right,1,Categorized,No Improvement,-0.04434581235317272,0.8527259978092881,20
+alpha,stability_right,2,All Subjects,All,0.03955522818956677,0.7987803025547435,44
+alpha,stability_right,2,Categorized,Worsened,0.0553048245578203,0.8716972025720815,11
+alpha,stability_right,2,Categorized,Improved,0.12643642277212047,0.6806343851637515,13
+alpha,stability_right,2,Categorized,No Improvement,-0.16580689765639758,0.48478641917326415,20
+alpha,stability_right,3,All Subjects,All,0.018620685278439117,0.9045067966576452,44
+alpha,stability_right,3,Categorized,Worsened,0.12154310870109943,0.7218455139620288,11
+alpha,stability_right,3,Categorized,Improved,0.09272004336622168,0.7632078815689092,13
+alpha,stability_right,3,Categorized,No Improvement,-0.24589625852434482,0.29600979726639265,20
+alpha,stability_right,4,All Subjects,All,0.10027679976749151,0.5172128374868596,44
+alpha,stability_right,4,Categorized,Worsened,0.3109726786931295,0.35195250957180624,11
+alpha,stability_right,4,Categorized,Improved,0.09141589903889838,0.7664547782091271,13
+alpha,stability_right,4,Categorized,No Improvement,-0.17473070357753404,0.4612430715564625,20
+alpha,stability_right,5,All Subjects,All,-0.041754114460880905,0.7878454882559757,44
+alpha,stability_right,5,Categorized,Worsened,0.03739787960033829,0.913071826650198,11
+alpha,stability_right,5,Categorized,Improved,-0.09026897205105407,0.7693131612171209,13
+alpha,stability_right,5,Categorized,No Improvement,-0.4216632446474072,0.06406127792108082,20
+beta,left-right,1,All Subjects,All,0.011343795355150963,0.941740629261379,44
+beta,left-right,1,Categorized,Worsened,-0.27113462710245256,0.41997522516217467,11
+beta,left-right,1,Categorized,Improved,0.10355263309024071,0.7363803303731928,13
+beta,left-right,1,Categorized,No Improvement,0.23994252041091668,0.3082282616609373,20
+beta,left-right,2,All Subjects,All,0.344337917729791,0.022090033218359423,44
+beta,left-right,2,Categorized,Worsened,0.7235714546314822,0.011835711243642678,11
+beta,left-right,2,Categorized,Improved,-0.05057456910884818,0.869669289841963,13
+beta,left-right,2,Categorized,No Improvement,0.353874906572219,0.1258431731000549,20
+beta,left-right,3,All Subjects,All,0.23283073917924257,0.12827189167953892,44
+beta,left-right,3,Categorized,Worsened,0.17296519315156456,0.6110442471410837,11
+beta,left-right,3,Categorized,Improved,0.4495517254119838,0.1232639976247126,13
+beta,left-right,3,Categorized,No Improvement,0.13722597653132793,0.5639945820861592,20
+beta,left-right,4,All Subjects,All,0.39610764352600286,0.00777499657224056,44
+beta,left-right,4,Categorized,Worsened,0.39451757744650756,0.22986550274889994,11
+beta,left-right,4,Categorized,Improved,0.09972643531516186,0.7458263832242402,13
+beta,left-right,4,Categorized,No Improvement,0.2501651042409629,0.2874342745840123,20
+beta,left-right,5,All Subjects,All,0.4253880385333539,0.003994456009801917,44
+beta,left-right,5,Categorized,Worsened,0.229062012552072,0.49808078145154877,11
+beta,left-right,5,Categorized,Improved,0.19218555339901836,0.5293346949307851,13
+beta,left-right,5,Categorized,No Improvement,0.3754213646581934,0.10286152887345598,20
+beta,left-rest,1,All Subjects,All,0.07911192345085799,0.609727002497779,44
+beta,left-rest,1,Categorized,Worsened,0.35060512125317145,0.2904575095291148,11
+beta,left-rest,1,Categorized,Improved,0.22593301765143428,0.45795894715854224,13
+beta,left-rest,1,Categorized,No Improvement,0.05305659692254593,0.8241939309958282,20
+beta,left-rest,2,All Subjects,All,0.33139126980517697,0.02799000523888903,44
+beta,left-rest,2,Categorized,Worsened,0.7005277777323904,0.0163548694653104,11
+beta,left-rest,2,Categorized,Improved,0.42426444085755977,0.14848735029213403,13
+beta,left-rest,2,Categorized,No Improvement,0.06985383188301934,0.7697986656418577,20
+beta,left-rest,3,All Subjects,All,0.3540095398866041,0.018396280531262982,44
+beta,left-rest,3,Categorized,Worsened,0.6684870978560469,0.024533372453583214,11
+beta,left-rest,3,Categorized,Improved,0.500126294520832,0.08177474102850463,13
+beta,left-rest,3,Categorized,No Improvement,-0.12294812926217241,0.6055728365764859,20
+beta,left-rest,4,All Subjects,All,0.309901021503665,0.040640838756804555,44
+beta,left-rest,4,Categorized,Worsened,0.5708901414814168,0.06661283258290074,11
+beta,left-rest,4,Categorized,Improved,0.11634750786768884,0.7050459535135486,13
+beta,left-rest,4,Categorized,No Improvement,0.07235544553430925,0.7617790115156031,20
+beta,left-rest,5,All Subjects,All,0.44453733930334416,0.0025014673736991565,44
+beta,left-rest,5,Categorized,Worsened,0.6965355075563006,0.017247888329036228,11
+beta,left-rest,5,Categorized,Improved,0.18636174875056322,0.5421192165254951,13
+beta,left-rest,5,Categorized,No Improvement,0.27118119451301653,0.2474753182983172,20
+beta,right-rest,1,All Subjects,All,0.07822799134526183,0.6137400532981736,44
+beta,right-rest,1,Categorized,Worsened,0.03739787960033829,0.913071826650198,11
+beta,right-rest,1,Categorized,Improved,0.40479665662548636,0.17004762748965385,13
+beta,right-rest,1,Categorized,No Improvement,0.0878997352000388,0.7124984551371656,20
+beta,right-rest,2,All Subjects,All,0.3858959422833865,0.009678149579299395,44
+beta,right-rest,2,Categorized,Worsened,0.47469974412129085,0.14011158689588896,11
+beta,right-rest,2,Categorized,Improved,0.39335775973548587,0.18360400199106658,13
+beta,right-rest,2,Categorized,No Improvement,0.20111762586100076,0.39518637632618503,20
+beta,right-rest,3,All Subjects,All,0.33185236786923666,0.027759417008785755,44
+beta,right-rest,3,Categorized,Worsened,0.6451134231058354,0.03208340233155908,11
+beta,right-rest,3,Categorized,Improved,0.4607905185472834,0.1130356714464513,13
+beta,right-rest,3,Categorized,No Improvement,-0.0666299539227257,0.7801669187729551,20
+beta,right-rest,4,All Subjects,All,0.360182265831524,0.016322630602392814,44
+beta,right-rest,4,Categorized,Worsened,0.4966280092561919,0.1201976927635294,11
+beta,right-rest,4,Categorized,Improved,0.16067036800776077,0.6000268471003608,13
+beta,right-rest,4,Categorized,No Improvement,0.20398077730416966,0.3883497022352549,20
+beta,right-rest,5,All Subjects,All,0.4286275818966982,0.0036972660460212886,44
+beta,right-rest,5,Categorized,Worsened,0.5843418687552857,0.059047422754129,11
+beta,right-rest,5,Categorized,Improved,0.09318087437528161,0.7620614110748698,13
+beta,right-rest,5,Categorized,No Improvement,0.31820683518001364,0.1715351673907044,20
+beta,stability_left,1,All Subjects,All,0.1702305913360641,0.2692626736776224,44
+beta,stability_left,1,Categorized,Worsened,0.08881996405080343,0.7951005615487838,11
+beta,stability_left,1,Categorized,Improved,-0.20710526618048142,0.4971964444248308,13
+beta,stability_left,1,Categorized,No Improvement,0.2328155148541568,0.3232488795691274,20
+beta,stability_left,2,All Subjects,All,0.24484185550250825,0.1091932775192427,44
+beta,stability_left,2,Categorized,Worsened,0.566874451717658,0.06899207215728678,11
+beta,stability_left,2,Categorized,Improved,-0.030906681122073888,0.9201619692031611,13
+beta,stability_left,2,Categorized,No Improvement,0.11207318082330578,0.6380543290083327,20
+beta,stability_left,3,All Subjects,All,0.244378450979825,0.10988675126042736,44
+beta,stability_left,3,Categorized,Worsened,0.28983356690262174,0.38729669327696215,11
+beta,stability_left,3,Categorized,Improved,0.3174959060722136,0.2904806340163606,13
+beta,stability_left,3,Categorized,No Improvement,0.16657488480681426,0.48273718482554007,20
+beta,stability_left,4,All Subjects,All,0.13948759967657473,0.3665018836504699,44
+beta,stability_left,4,Categorized,Worsened,0.20886224688344518,0.5376762814363221,11
+beta,stability_left,4,Categorized,Improved,0.09418607779765285,0.7595621863372697,13
+beta,stability_left,4,Categorized,No Improvement,0.10545421317234435,0.6581444263893028,20
+beta,stability_left,5,All Subjects,All,0.2621870428733246,0.08555868224312353,44
+beta,stability_left,5,Categorized,Worsened,0.6918607726062582,0.018337354318294488,11
+beta,stability_left,5,Categorized,Improved,-0.13394750691446733,0.6626430130752161,13
+beta,stability_left,5,Categorized,No Improvement,0.2006427335125209,0.39632671884332993,20
+beta,stability_right,1,All Subjects,All,0.11844690214988798,0.44381267140795844,44
+beta,stability_right,1,Categorized,Worsened,0.17763992810160686,0.6012868993146616,11
+beta,stability_right,1,Categorized,Improved,-0.24476076912238715,0.4202727603206694,13
+beta,stability_right,1,Categorized,No Improvement,0.16550490681809105,0.48559340481883195,20
+beta,stability_right,2,All Subjects,All,0.24734535095754415,0.10550438867377318,44
+beta,stability_right,2,Categorized,Worsened,0.6083530701360234,0.0470356212630878,11
+beta,stability_right,2,Categorized,Improved,-0.07586185366327228,0.8054369229633416,13
+beta,stability_right,2,Categorized,No Improvement,0.04605747157122155,0.8471044230615122,20
+beta,stability_right,3,All Subjects,All,0.3317080214717294,0.027831432145371336,44
+beta,stability_right,3,Categorized,Worsened,0.41137667560372115,0.2087527723615058,11
+beta,stability_right,3,Categorized,Improved,0.2725407335310152,0.36765643146112037,13
+beta,stability_right,3,Categorized,No Improvement,0.20861521287710544,0.37742427068425033,20
+beta,stability_right,4,All Subjects,All,0.1993394217600205,0.19453938690597328,44
+beta,stability_right,4,Categorized,Worsened,0.2692002293164405,0.4234295428083369,11
+beta,stability_right,4,Categorized,Improved,0.03878250262256294,0.8998995592256203,13
+beta,stability_right,4,Categorized,No Improvement,0.1285463766407409,0.5891209506712438,20
+beta,stability_right,5,All Subjects,All,0.24109401608532785,0.1148983319545986,44
+beta,stability_right,5,Categorized,Worsened,0.6310892182557085,0.037322418341483164,11
+beta,stability_right,5,Categorized,Improved,-0.28536642777429994,0.3446139333876149,13
+beta,stability_right,5,Categorized,No Improvement,-0.011756410166749273,0.9607660334902554,20
+gamma,left-right,1,All Subjects,All,0.036904165408640464,0.8120143067561812,44
+gamma,left-right,1,Categorized,Worsened,-0.4440998202540172,0.17119078766942497,11
+gamma,left-right,1,Categorized,Improved,0.13179426029667,0.6677841772094999,13
+gamma,left-right,1,Categorized,No Improvement,0.18451025496945078,0.436129520520664,20
+gamma,left-right,2,All Subjects,All,0.2426960022553346,0.11243271240969133,44
+gamma,left-right,2,Categorized,Worsened,0.6867015715929353,0.019595904205191795,11
+gamma,left-right,2,Categorized,Improved,-0.3287346992075132,0.27277951436978504,13
+gamma,left-right,2,Categorized,No Improvement,0.2594570898512147,0.26930363361351367,20
+gamma,left-right,3,All Subjects,All,0.11728144797466497,0.4483412776920581,44
+gamma,left-right,3,Categorized,Worsened,0.14959151840135315,0.6606608608440949,11
+gamma,left-right,3,Categorized,Improved,0.34840258719428746,0.24336274220423107,13
+gamma,left-right,3,Categorized,No Improvement,-0.06980280887142692,0.769962472186638,20
+gamma,left-right,4,All Subjects,All,0.3907509768717565,0.008728556827573668,44
+gamma,left-right,4,Categorized,Worsened,0.5476832251610341,0.08115247105080517,11
+gamma,left-right,4,Categorized,Improved,0.11634750786768884,0.7050459535135486,13
+gamma,left-right,4,Categorized,No Improvement,0.26709935745112034,0.2549424349677354,20
+gamma,left-right,5,All Subjects,All,0.4514483651451452,0.0020986445410278846,44
+gamma,left-right,5,Categorized,Worsened,0.23373674750211426,0.48910389448745717,11
+gamma,left-right,5,Categorized,Improved,0.2475116975593418,0.4149009473285957,13
+gamma,left-right,5,Categorized,No Improvement,0.39658290295834214,0.0834185942957794,20
+gamma,left-rest,1,All Subjects,All,-0.022908573736700966,0.882656147335189,44
+gamma,left-rest,1,Categorized,Worsened,-0.23373674750211426,0.48910389448745717,11
+gamma,left-rest,1,Categorized,Improved,0.11296650882571714,0.7132865850762509,13
+gamma,left-rest,1,Categorized,No Improvement,-0.06572682902345243,0.7830779408256077,20
+gamma,left-rest,2,All Subjects,All,0.32638427889510524,0.030597954983841692,44
+gamma,left-rest,2,Categorized,Worsened,0.6867015715929353,0.019595904205191795,11
+gamma,left-rest,2,Categorized,Improved,0.12643642277212047,0.6806343851637515,13
+gamma,left-rest,2,Categorized,No Improvement,0.16196877502546245,0.49509191906321326,20
+gamma,left-rest,3,All Subjects,All,0.2878988898282699,0.05808324293773168,44
+gamma,left-rest,3,Categorized,Worsened,0.5375945192548629,0.08808209537354574,11
+gamma,left-rest,3,Categorized,Improved,0.44674202712815897,0.12591434605642285,13
+gamma,left-rest,3,Categorized,No Improvement,-0.07059602260860223,0.7674169681595209,20
+gamma,left-rest,4,All Subjects,All,0.2507634216407854,0.10062268719323356,44
+gamma,left-rest,4,Categorized,Worsened,0.2645588460523639,0.43177317188898634,11
+gamma,left-rest,4,Categorized,Improved,0.13573875917897033,0.6583764914827057,13
+gamma,left-rest,4,Categorized,No Improvement,0.014625036863317828,0.9512025828095115,20
+gamma,left-rest,5,All Subjects,All,0.30098957338093635,0.04710355763829583,44
+gamma,left-rest,5,Categorized,Worsened,0.3225567115529177,0.3333252859403973,11
+gamma,left-rest,5,Categorized,Improved,0.09900467902373672,0.7476119581921121,13
+gamma,left-rest,5,Categorized,No Improvement,0.2218042718126696,0.3472953754516799,20
+gamma,right-rest,1,All Subjects,All,-0.05782389190775003,0.7092746314584761,44
+gamma,right-rest,1,Categorized,Worsened,-0.2804840970025371,0.40347319397730885,11
+gamma,right-rest,1,Categorized,Improved,0.1412081360321464,0.6454084264756377,13
+gamma,right-rest,1,Categorized,No Improvement,-0.05622415494777256,0.8138691493672506,20
+gamma,right-rest,2,All Subjects,All,0.41686775748425886,0.004877960307250754,44
+gamma,right-rest,2,Categorized,Worsened,0.566874451717658,0.06899207215728678,11
+gamma,right-rest,2,Categorized,Improved,0.26973103524719033,0.3728112344846707,13
+gamma,right-rest,2,Categorized,No Improvement,0.32854329720804704,0.1572728877486952,20
+gamma,right-rest,3,All Subjects,All,0.25614268237666826,0.09329372651907608,44
+gamma,right-rest,3,Categorized,Worsened,0.5142208445046514,0.10560900499736017,11
+gamma,right-rest,3,Categorized,Improved,0.40178685458696056,0.17355040988704032,13
+gamma,right-rest,3,Categorized,No Improvement,-0.0690095951342516,0.7725102433166634,20
+gamma,right-rest,4,All Subjects,All,0.25969119939786267,0.08868975002349629,44
+gamma,right-rest,4,Categorized,Worsened,0.01856553305630624,0.9567929275955727,11
+gamma,right-rest,4,Categorized,Improved,0.20499322814783272,0.5016910799550024,13
+gamma,right-rest,4,Categorized,No Improvement,0.16549383819017544,0.4856229952313008,20
+gamma,right-rest,5,All Subjects,All,0.3017814617586427,0.046497496683291104,44
+gamma,right-rest,5,Categorized,Worsened,0.425400880453848,0.1921033043972192,11
+gamma,right-rest,5,Categorized,Improved,-0.0757094604299163,0.8058210618391182,13
+gamma,right-rest,5,Categorized,No Improvement,0.1692923064011895,0.4755209217001938,20
+gamma,stability_left,1,All Subjects,All,0.23814604144937052,0.11954238797263785,44
+gamma,stability_left,1,Categorized,Worsened,0.028048409700253716,0.9347573288347135,11
+gamma,stability_left,1,Categorized,Improved,-0.2353468933869107,0.4389169880057322,13
+gamma,stability_left,1,Categorized,No Improvement,0.3025017914091425,0.19485598142650795,20
+gamma,stability_left,2,All Subjects,All,0.2572878043361151,0.09178824475104516,44
+gamma,stability_left,2,Categorized,Worsened,0.6037443347562049,0.049197425048273825,11
+gamma,stability_left,2,Categorized,Improved,-0.19105948330009312,0.5317963823025426,13
+gamma,stability_left,2,Categorized,No Improvement,0.20572337301812293,0.3842211564699022,20
+gamma,stability_left,3,All Subjects,All,0.22604645849640043,0.14009698686863137,44
+gamma,stability_left,3,Categorized,Worsened,0.196338867901776,0.5628540906862357,11
+gamma,stability_left,3,Categorized,Improved,0.36526077689723685,0.21973515407451885,13
+gamma,stability_left,3,Categorized,No Improvement,0.06266388523684917,0.792971132830237,20
+gamma,stability_left,4,All Subjects,All,0.16862786627567483,0.2738636594477776,44
+gamma,stability_left,4,Categorized,Worsened,0.07890351548930152,0.8176241864023993,11
+gamma,stability_left,4,Categorized,Improved,0.1495896529727428,0.6257144602159641,13
+gamma,stability_left,4,Categorized,No Improvement,0.09467787022042594,0.6913357808884448,20
+gamma,stability_left,5,All Subjects,All,0.34555129209004887,0.021595007027934897,44
+gamma,stability_left,5,Categorized,Worsened,0.6404386881557932,0.03376843050989918,11
+gamma,stability_left,5,Categorized,Improved,-0.17180223712942547,0.5746426211652302,13
+gamma,stability_left,5,Categorized,No Improvement,0.3401521341579456,0.14225872002692905,20
+gamma,stability_right,1,All Subjects,All,0.1342103580330198,0.3850873085555838,44
+gamma,stability_right,1,Categorized,Worsened,0.08414522910076114,0.805702003879065,11
+gamma,stability_right,1,Categorized,Improved,-0.09413875735476429,0.7596797905606796,13
+gamma,stability_right,1,Categorized,No Improvement,0.14570766916042466,0.5399078491954596,20
+gamma,stability_right,2,All Subjects,All,0.26529898979222993,0.08177608735753815,44
+gamma,stability_right,2,Categorized,Worsened,0.5760919224772947,0.06361398041762638,11
+gamma,stability_right,2,Categorized,Improved,-0.014048491419124494,0.963668722555174,13
+gamma,stability_right,2,Categorized,No Improvement,0.17655364102301596,0.4565066959579027,20
+gamma,stability_right,3,All Subjects,All,0.36086599376819994,0.016105623866709943,44
+gamma,stability_right,3,Categorized,Worsened,0.41137667560372115,0.2087527723615058,11
+gamma,stability_right,3,Categorized,Improved,0.40178685458696056,0.17355040988704032,13
+gamma,stability_right,3,Categorized,No Improvement,0.22923877004366341,0.3309484019262965,20
+gamma,stability_right,4,All Subjects,All,0.24890644386731337,0.10325283741687673,44
+gamma,stability_right,4,Categorized,Worsened,0.18565533056306235,0.5846933394322806,11
+gamma,stability_right,4,Categorized,Improved,0.4293777076069469,0.14313616877350985,13
+gamma,stability_right,4,Categorized,No Improvement,0.12007925003566214,0.6140758822264094,20
+gamma,stability_right,5,All Subjects,All,0.3827700458422479,0.010335398379577213,44
+gamma,stability_right,5,Categorized,Worsened,0.6451134231058354,0.03208340233155908,11
+gamma,stability_right,5,Categorized,Improved,-0.1514189208598326,0.621445925383421,13
+gamma,stability_right,5,Categorized,No Improvement,0.11286153760079301,0.6356772529151942,20
+broadband,left-right,1,All Subjects,All,-0.0715248395444908,0.6445292921367433,44
+broadband,left-right,1,Categorized,Worsened,-0.004674734950042286,0.9891165153786123,11
+broadband,left-right,1,Categorized,Improved,-0.18827751470952858,0.537899192654941,13
+broadband,left-right,1,Categorized,No Improvement,0.09740240927571865,0.6828899275668543,20
+broadband,left-right,2,All Subjects,All,0.12481713054393132,0.4195096670181787,44
+broadband,left-right,2,Categorized,Worsened,0.4470473318423807,0.1680279833533341,11
+broadband,left-right,2,Categorized,Improved,-0.016858189702949396,0.9564081447890562,13
+broadband,left-right,2,Categorized,No Improvement,0.009979118840431336,0.9666938516300371,20
+broadband,left-right,3,All Subjects,All,0.06380110769821774,0.6807463801454346,44
+broadband,left-right,3,Categorized,Worsened,0.10284416890093029,0.7634885461148249,11
+broadband,left-right,3,Categorized,Improved,0.19667887986774293,0.5195616200289948,13
+broadband,left-right,3,Categorized,No Improvement,-0.015071061006330815,0.949716168796633,20
+broadband,left-right,4,All Subjects,All,0.10663337753053051,0.49086651196933573,44
+broadband,left-right,4,Categorized,Worsened,0.12531734813006712,0.713518028393449,11
+broadband,left-right,4,Categorized,Improved,-0.19945287063032371,0.5135682528553902,13
+broadband,left-right,4,Categorized,No Improvement,0.11161212343058342,0.6394461020619012,20
+broadband,left-right,5,All Subjects,All,0.2922788012261664,0.054202138147740955,44
+broadband,left-right,5,Categorized,Worsened,0.4955219047044823,0.12115584802688335,11
+broadband,left-right,5,Categorized,Improved,-0.2416878929108867,0.4263143143946557,13
+broadband,left-right,5,Categorized,No Improvement,0.478877774125587,0.03266596243222024,20
+broadband,left-rest,1,All Subjects,All,0.06143328133893443,0.6919976797952629,44
+broadband,left-rest,1,Categorized,Worsened,0.5375945192548629,0.08808209537354574,11
+broadband,left-rest,1,Categorized,Improved,0.11296650882571714,0.7132865850762509,13
+broadband,left-rest,1,Categorized,No Improvement,0.047513370378399346,0.8423284170626275,20
+broadband,left-rest,2,All Subjects,All,0.29920347109757284,0.04849404855828369,44
+broadband,left-rest,2,Categorized,Worsened,0.33643768272674013,0.3117110803890415,11
+broadband,left-rest,2,Categorized,Improved,0.278160130098665,0.35746169690300245,13
+broadband,left-rest,2,Categorized,No Improvement,0.1251227977684852,0.5991596803893513,20
+broadband,left-rest,3,All Subjects,All,0.2369446115082001,0.12147516888919753,44
+broadband,left-rest,3,Categorized,Worsened,0.3178819766028755,0.34077826406210787,11
+broadband,left-rest,3,Categorized,Improved,0.4692196133987582,0.10575076784849981,13
+broadband,left-rest,3,Categorized,No Improvement,-0.11342956441606876,0.6339666440051235,20
+broadband,left-rest,4,All Subjects,All,0.11213288862889008,0.4686466440064214,44
+broadband,left-rest,4,Categorized,Worsened,0.07890351548930152,0.8176241864023993,11
+broadband,left-rest,4,Categorized,Improved,-0.08864572028014388,0.7733632298736423,13
+broadband,left-rest,4,Categorized,No Improvement,0.1947439119168111,0.41064189065372814,20
+broadband,left-rest,5,All Subjects,All,0.3310093418812593,0.02818220427459222,44
+broadband,left-rest,5,Categorized,Worsened,0.35995459115325595,0.2768835578952033,11
+broadband,left-rest,5,Categorized,Improved,0.12229989761755714,0.6906101928100832,13
+broadband,left-rest,5,Categorized,No Improvement,0.2845051260353324,0.224083600693162,20
+broadband,right-rest,1,All Subjects,All,0.028948776458274858,0.8520249357504268,44
+broadband,right-rest,1,Categorized,Worsened,-0.07479575920067658,0.8269916263784496,11
+broadband,right-rest,1,Categorized,Improved,0.037655502941905714,0.9027958780862732,13
+broadband,right-rest,1,Categorized,No Improvement,0.1306617685405982,0.5829538339187477,20
+broadband,right-rest,2,All Subjects,All,0.2674448430394035,0.07924486042599312,44
+broadband,right-rest,2,Categorized,Worsened,0.488525950260746,0.12732947747022053,11
+broadband,right-rest,2,Categorized,Improved,0.21353706957069232,0.4836230772079584,13
+broadband,right-rest,2,Categorized,No Improvement,0.10746743366618362,0.652009137682873,20
+broadband,right-rest,3,All Subjects,All,0.17963909169780992,0.243287763069031,44
+broadband,right-rest,3,Categorized,Worsened,0.16361572325148,0.6307289153641087,11
+broadband,right-rest,3,Categorized,Improved,0.4832681048178826,0.09432867839882428,13
+broadband,right-rest,3,Categorized,No Improvement,-0.14595132764025628,0.5392229201271257,20
+broadband,right-rest,4,All Subjects,All,0.16548528850518365,0.2830346203369045,44
+broadband,right-rest,4,Categorized,Worsened,0.01856553305630624,0.9567929275955727,11
+broadband,right-rest,4,Categorized,Improved,0.00831053627626349,0.978503705787744,13
+broadband,right-rest,4,Categorized,No Improvement,0.3525403622841876,0.12737749226513953,20
+broadband,right-rest,5,All Subjects,All,0.32474622471212716,0.0314936016647394,44
+broadband,right-rest,5,Categorized,Worsened,0.458124025104144,0.15646578268390113,11
+broadband,right-rest,5,Categorized,Improved,0.21548077199283874,0.4795553882578866,13
+broadband,right-rest,5,Categorized,No Improvement,0.3667999972025773,0.11165840349641021,20
+broadband,stability_left,1,All Subjects,All,-0.035578267250246196,0.8186528540220819,44
+broadband,stability_left,1,Categorized,Worsened,0.3038577717527486,0.36365533051558374,11
+broadband,stability_left,1,Categorized,Improved,-0.45186603530286856,0.1211091095273336,13
+broadband,stability_left,1,Categorized,No Improvement,-0.49651472045427314,0.02595626046164299,20
+broadband,stability_left,2,All Subjects,All,-0.04019898416371885,0.7955749359945279,44
+broadband,stability_left,2,Categorized,Worsened,0.5069608917800194,0.11148158531428173,11
+broadband,stability_left,2,Categorized,Improved,-0.2950183198016144,0.32780794020705806,13
+broadband,stability_left,2,Categorized,No Improvement,-0.33468429341754324,0.14919976741883553,20
+broadband,stability_left,3,All Subjects,All,-0.05412989906522999,0.7271069569270889,44
+broadband,stability_left,3,Categorized,Worsened,0.43942508530397484,0.17628145144003646,11
+broadband,stability_left,3,Categorized,Improved,0.25287284554424094,0.4045327101035435,13
+broadband,stability_left,3,Categorized,No Improvement,-0.39422722737612703,0.08543688839534856,20
+broadband,stability_left,4,All Subjects,All,-0.15498622186286082,0.31511231523377586,44
+broadband,stability_left,4,Categorized,Worsened,0.3109726786931295,0.35195250957180624,11
+broadband,stability_left,4,Categorized,Improved,-0.1579001892490063,0.6064103882789702,13
+broadband,stability_left,4,Categorized,No Improvement,-0.29404021483091636,0.20826155562009194,20
+broadband,stability_left,5,All Subjects,All,-0.048233201187569325,0.7558665701429447,44
+broadband,stability_left,5,Categorized,Worsened,0.3412556513530869,0.3043912593136264,11
+broadband,stability_left,5,Categorized,Improved,-0.13977131156292244,0.6488064312462098,13
+broadband,stability_left,5,Categorized,No Improvement,0.10110512743404372,0.6714698756334192,20
+broadband,stability_right,1,All Subjects,All,0.08169005875884687,0.5980870476668235,44
+broadband,stability_right,1,Categorized,Worsened,0.11686837375105713,0.7321974564442025,11
+broadband,stability_right,1,Categorized,Improved,-0.42362440809643925,0.14916622588368456,13
+broadband,stability_right,1,Categorized,No Improvement,0.02058912716397305,0.931341439678246,20
+broadband,stability_right,2,All Subjects,All,-0.11594760378894707,0.4535550838586977,44
+broadband,stability_right,2,Categorized,Worsened,0.41478618418365215,0.20462874510762538,11
+broadband,stability_right,2,Categorized,Improved,-0.4074062511546103,0.1670475448543651,13
+broadband,stability_right,2,Categorized,No Improvement,-0.3032116878438752,0.1937582599126319,20
+broadband,stability_right,3,All Subjects,All,-0.057955078599172906,0.7086440914301761,44
+broadband,stability_right,3,Categorized,Worsened,0.14491678345131087,0.6707407070450806,11
+broadband,stability_right,3,Categorized,Improved,0.0,1.0,13
+broadband,stability_right,3,Categorized,No Improvement,-0.1602291749094118,0.49979774799334487,20
+broadband,stability_right,4,All Subjects,All,-0.09034911090162163,0.559724983132659,44
+broadband,stability_right,4,Categorized,Worsened,-0.00928276652815312,0.9783899477834005,11
+broadband,stability_right,4,Categorized,Improved,-0.2742476971166951,0.364543415630718,13
+broadband,stability_right,4,Categorized,No Improvement,-0.003848693911399428,0.9871517565791044,20
+broadband,stability_right,5,All Subjects,All,-0.07234980178135399,0.6407067917424035,44
+broadband,stability_right,5,Categorized,Worsened,0.12154310870109943,0.7218455139620288,11
+broadband,stability_right,5,Categorized,Improved,-0.4076663253918571,0.16675043094961503,13
+broadband,stability_right,5,Categorized,No Improvement,0.03683675185581438,0.8774653267629293,20
+best_freq_band,left-right,1,All Subjects,All,-0.11144910631391822,0.4713797975273569,44
+best_freq_band,left-right,1,Categorized,Worsened,-0.023373674750211428,0.9456158609294651,11
+best_freq_band,left-right,1,Categorized,Improved,-0.24476076912238715,0.4202727603206694,13
+best_freq_band,left-right,1,Categorized,No Improvement,0.036426917290106164,0.8788189279774389,20
+best_freq_band,left-right,2,All Subjects,All,0.16980852029300456,0.27046933404170787,44
+best_freq_band,left-right,2,Categorized,Worsened,0.6590491593140252,0.027410898867392435,11
+best_freq_band,left-right,2,Categorized,Improved,-0.2893989232339646,0.3375362598960987,13
+best_freq_band,left-right,2,Categorized,No Improvement,-0.008443869788057286,0.9718157490552224,20
+best_freq_band,left-right,3,All Subjects,All,0.1263752710176236,0.41368221287235063,44
+best_freq_band,left-right,3,Categorized,Worsened,0.20101360285181827,0.5534012690518872,11
+best_freq_band,left-right,3,Categorized,Improved,0.12081702620447066,0.694197670564038,13
+best_freq_band,left-right,3,Categorized,No Improvement,0.1887848694477228,0.4253835419286698,20
+best_freq_band,left-right,4,All Subjects,All,0.19648253287775583,0.20114356743622766,44
+best_freq_band,left-right,4,Categorized,Worsened,0.11139319833783745,0.744372954536936,11
+best_freq_band,left-right,4,Categorized,Improved,-0.19945287063032371,0.5135682528553902,13
+best_freq_band,left-right,4,Categorized,No Improvement,0.1862767853117323,0.4316714037080358,20
+best_freq_band,left-right,5,All Subjects,All,0.4141576215404273,0.00519258481222375,44
+best_freq_band,left-right,5,Categorized,Worsened,0.43942508530397484,0.17628145144003646,11
+best_freq_band,left-right,5,Categorized,Improved,-0.24459979523511427,0.42058817638720714,13
+best_freq_band,left-right,5,Categorized,No Improvement,0.46006751785878813,0.041241966814562575,20
+best_freq_band,left-rest,1,All Subjects,All,0.039040334663831236,0.8013463990966714,44
+best_freq_band,left-rest,1,Categorized,Worsened,0.3038577717527486,0.36365533051558374,11
+best_freq_band,left-rest,1,Categorized,Improved,-0.037655502941905714,0.9027958780862732,13
+best_freq_band,left-rest,1,Categorized,No Improvement,0.019797237657666392,0.9339765265464511,20
+best_freq_band,left-rest,2,All Subjects,All,0.222095811082468,0.1473452080299556,44
+best_freq_band,left-rest,2,Categorized,Worsened,0.04608735379818358,0.8929644613908923,11
+best_freq_band,left-rest,2,Categorized,Improved,0.22758556098981683,0.4545878955199555,13
+best_freq_band,left-rest,2,Categorized,No Improvement,0.04068409988791237,0.864774757160105,20
+best_freq_band,left-rest,3,All Subjects,All,0.16303925598447272,0.2903100555730612,44
+best_freq_band,left-rest,3,Categorized,Worsened,0.13556731355122628,0.6910458130712094,11
+best_freq_band,left-rest,3,Categorized,Improved,0.47764870825023287,0.09879089838322387,13
+best_freq_band,left-rest,3,Categorized,No Improvement,-0.16816131228116485,0.47851775030717625,20
+best_freq_band,left-rest,4,All Subjects,All,0.14470142188670784,0.3486796742511493,44
+best_freq_band,left-rest,4,Categorized,Worsened,0.08354489875337806,0.807065609417889,11
+best_freq_band,left-rest,4,Categorized,Improved,0.11357732910893435,0.7117956605551508,13
+best_freq_band,left-rest,4,Categorized,No Improvement,0.07235544553430925,0.7617790115156031,20
+best_freq_band,left-rest,5,All Subjects,All,0.31150009184867533,0.039561688456553445,44
+best_freq_band,left-rest,5,Categorized,Worsened,0.20101360285181827,0.5534012690518872,11
+best_freq_band,left-rest,5,Categorized,Improved,0.017471413945365305,0.9548238977483299,13
+best_freq_band,left-rest,5,Categorized,No Improvement,0.24139828875725172,0.3052129395218596,20
+best_freq_band,right-rest,1,All Subjects,All,0.11417456363950641,0.46053638491279325,44
+best_freq_band,right-rest,1,Categorized,Worsened,-0.15426625335139543,0.6506313597214046,11
+best_freq_band,right-rest,1,Categorized,Improved,0.33889952647715144,0.25732764110322837,13
+best_freq_band,right-rest,1,Categorized,No Improvement,0.08869162470634544,0.7100152116451623,20
+best_freq_band,right-rest,2,All Subjects,All,0.33790035798827023,0.02487822152472621,44
+best_freq_band,right-rest,2,Categorized,Worsened,0.05991355993763865,0.8610912893329105,11
+best_freq_band,right-rest,2,Categorized,Improved,0.5478911653458554,0.05257557767659601,13
+best_freq_band,right-rest,2,Categorized,No Improvement,0.051430843254530734,0.8295040670501144,20
+best_freq_band,right-rest,3,All Subjects,All,0.21319962911825252,0.16467196366939046,44
+best_freq_band,right-rest,3,Categorized,Worsened,-0.09349469900084571,0.7845301314830786,11
+best_freq_band,right-rest,3,Categorized,Improved,0.6996148726724,0.007770530286486903,13
+best_freq_band,right-rest,3,Categorized,No Improvement,-0.09597886219821201,0.6872983584752534,20
+best_freq_band,right-rest,4,All Subjects,All,0.29718786597758706,0.05010290784499167,44
+best_freq_band,right-rest,4,Categorized,Worsened,0.14852426445044992,0.6629577308978003,11
+best_freq_band,right-rest,4,Categorized,Improved,0.4626198527120009,0.11142675632976683,13
+best_freq_band,right-rest,4,Categorized,No Improvement,0.2532440593700824,0.28134521581024446,20
+best_freq_band,right-rest,5,All Subjects,All,0.3241703058919771,0.03181360265275722,44
+best_freq_band,right-rest,5,Categorized,Worsened,0.45344929015410174,0.16128320085656453,11
+best_freq_band,right-rest,5,Categorized,Improved,0.5154067113882764,0.0714409009946152,13
+best_freq_band,right-rest,5,Categorized,No Improvement,0.3111529890799641,0.1817607966418314,20
+best_freq_band,stability_left,1,All Subjects,All,0.21604773880946604,0.15897120537437495,44
+best_freq_band,stability_left,1,Categorized,Worsened,0.35060512125317145,0.2904575095291148,11
+best_freq_band,stability_left,1,Categorized,Improved,0.047069378677382145,0.8786399689790494,13
+best_freq_band,stability_left,1,Categorized,No Improvement,-0.09898618828833197,0.6779968874241087,20
+best_freq_band,stability_left,2,All Subjects,All,0.26358230719449105,0.08384621693219588,44
+best_freq_band,stability_left,2,Categorized,Worsened,0.49774342102038266,0.11923641501152914,11
+best_freq_band,stability_left,2,Categorized,Improved,0.11238793135299595,0.7146996747879957,13
+best_freq_band,stability_left,2,Categorized,No Improvement,-0.07138908093539341,0.7648742532552489,20
+best_freq_band,stability_left,3,All Subjects,All,0.23398551035930082,0.12633592733510066,44
+best_freq_band,stability_left,3,Categorized,Worsened,0.5936913386553704,0.05414769885749949,11
+best_freq_band,stability_left,3,Categorized,Improved,0.23320495755746662,0.4432149843749288,13
+best_freq_band,stability_left,3,Categorized,No Improvement,0.15626310622353526,0.5106069243298286,20
+best_freq_band,stability_left,4,All Subjects,All,0.16812791072127853,0.2753094268555729,44
+best_freq_band,stability_left,4,Categorized,Worsened,0.5291176921047278,0.09419810404200515,11
+best_freq_band,stability_left,4,Categorized,Improved,0.13573875917897033,0.6583764914827057,13
+best_freq_band,stability_left,4,Categorized,No Improvement,0.049263282065912684,0.8365949369568589,20
+best_freq_band,stability_left,5,All Subjects,All,0.15297843660236538,0.3214989010505156,44
+best_freq_band,stability_left,5,Categorized,Worsened,0.5329197843048206,0.09142144126142822,11
+best_freq_band,stability_left,5,Categorized,Improved,0.14850701853560508,0.6282458298565519,13
+best_freq_band,stability_left,5,Categorized,No Improvement,0.21396666503483677,0.3650266434635866,20
+best_freq_band,stability_right,1,All Subjects,All,0.2122173663518826,0.1666720457784371,44
+best_freq_band,stability_right,1,Categorized,Worsened,0.2571104222523257,0.44532446464350384,11
+best_freq_band,stability_right,1,Categorized,Improved,0.05648325441285857,0.8545804114380884,13
+best_freq_band,stability_right,1,Categorized,No Improvement,0.23043984633523681,0.32835090055363814,20
+best_freq_band,stability_right,2,All Subjects,All,0.22438472121278652,0.1431128536351301,44
+best_freq_band,stability_right,2,Categorized,Worsened,0.3133940058276483,0.3480151019953285,11
+best_freq_band,stability_right,2,Categorized,Improved,0.05338426739267308,0.8624888590398837,13
+best_freq_band,stability_right,2,Categorized,No Improvement,0.017655364102301594,0.9411070508290196,20
+best_freq_band,stability_right,3,All Subjects,All,0.2951162097036339,0.05180116201420068,44
+best_freq_band,stability_right,3,Categorized,Worsened,0.4627987600541863,0.15173890482993194,11
+best_freq_band,stability_right,3,Categorized,Improved,0.17139159531331885,0.5755712290333833,13
+best_freq_band,stability_right,3,Categorized,No Improvement,0.26493338821655216,0.25896224448807714,20
+best_freq_band,stability_right,4,All Subjects,All,0.2623338216139575,0.08537726274348136,44
+best_freq_band,stability_right,4,Categorized,Worsened,0.12531734813006712,0.713518028393449,11
+best_freq_band,stability_right,4,Categorized,Improved,0.24377573077039566,0.42220472943771314,13
+best_freq_band,stability_right,4,Categorized,No Improvement,0.30866525169423414,0.1854636171997242,20
+best_freq_band,stability_right,5,All Subjects,All,0.12447045500493636,0.42081253123050566,44
+best_freq_band,stability_right,5,Categorized,Worsened,0.18698939800169143,0.5819486546099306,11
+best_freq_band,stability_right,5,Categorized,Improved,0.19218555339901836,0.5293346949307851,13
+best_freq_band,stability_right,5,Categorized,No Improvement,0.0619170935448795,0.7953879276144215,20
