@@ -1,4 +1,4 @@
-# Beyond Hemispheric Laterality — paper, code and poster
+# Beyond Hemispheric Laterality
 
 **Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training**
 
@@ -6,12 +6,16 @@ Sainath Murali, Aryan Sudeep, Raghavendran Lakshminarayanan, and Nivethida Thiru
 
 Published in the **Proceedings of the 10th Graz Brain-Computer Interface Conference 2026: Science or Application?**, pp. **565–570**, Verlag der Technischen Universität Graz.
 
-- **Paper DOI:** [10.3217/978-3-99161-093-9-097](https://doi.org/10.3217/978-3-99161-093-9-097)
-- **Proceedings DOI:** [10.3217/978-3-99161-093-9](https://www.tugraz-verlag.at/en/gesamtverzeichnis/informatik-und-biomedizinische-technik/proceedings-of-the-10th-graz-brain-computer-interface-conference-2026-ebook/)
-- [Published paper PDF](paper/published-paper.pdf) · [BibTeX](paper/citation.bib) · [Poster PDF](assets/poster.pdf)
-- [Figure-to-code map](docs/CODE_MAP.md) · [Reproducibility notes](docs/REPRODUCIBILITY.md)
+[![Paper PDF](assets/readme/paper.svg)](paper/published-paper.pdf)
+[![Poster PDF](assets/readme/poster.svg)](assets/poster.pdf)
+[![Paper DOI](assets/readme/doi.svg)](https://doi.org/10.3217/978-3-99161-093-9-097)
+[![Proceedings](assets/readme/proceedings.svg)](https://www.tugraz-verlag.at/en/gesamtverzeichnis/informatik-und-biomedizinische-technik/proceedings-of-the-10th-graz-brain-computer-interface-conference-2026-ebook/)
 
-The study relates covariance-based class distinctiveness, rest distinctiveness, and stability to self-reported motor-imagery performance over five runs. The neural cohort has 44 participants: 13 Improved, 20 Unchanged, and 11 Worsened. The original questionnaire figure uses a different 49-person cohort; the reproduction exposes both.
+[![Figure-to-code map](assets/readme/code-map.svg)](docs/CODE_MAP.md)
+[![Reproducibility notes](assets/readme/methods.svg)](docs/REPRODUCIBILITY.md)
+[![BibTeX](assets/readme/bibtex.svg)](paper/citation.bib)
+
+We looked at how EEG patterns changed over five runs of motor imagery BCI training. Alongside left–right separation, we measured how consistent the patterns were across trials and how distinct each imagery condition was from pre-cue rest. The EEG analysis includes 44 participants (13 improved, 20 unchanged, 11 worsened), grouped by changes in their expected accuracy. The original questionnaire figure includes data from 49 participants.
 
 ## Reproduce the analyses
 

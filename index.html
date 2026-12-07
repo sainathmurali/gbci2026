@@ -19,65 +19,123 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-nav"><a class="wordmark" href="/">HMNN <span>/ Research</span></a><nav aria-label="Main navigation"><a href="#study">Study</a><a href="#figures">Results</a><a href="#code">Code</a><a href="#cite">Cite</a><a href="/poster.html">Poster</a></nav></header>
-  <main id="main">
-    <section class="hero">
-      <div class="publication-line"><span class="venue">GRAZ BCI 2026</span><span>Published conference paper · pp. 565–570</span></div>
-      <h1>Beyond Hemispheric<br><em>Laterality.</em></h1>
+  <header class="site-nav wrap">
+    <a class="wordmark" href="/">HMNN Lab <span>· IIT Bombay</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#study">Study</a><a href="#figures">Figures</a><a href="#code">Code</a><a href="#cite">Citation</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="paper-title">
+      <p class="venue">Graz BCI Conference 2026 <span>· pp. 565–570</span></p>
+      <h1 id="paper-title">Beyond Hemispheric Laterality</h1>
       <p class="subtitle">Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training</p>
-      <p class="authors">Sainath Murali · Aryan Sudeep · Raghavendran Lakshminarayanan · Nivethida Thirugnanasambandam</p>
+      <p class="authors">Sainath Murali, Aryan Sudeep, Raghavendran Lakshminarayanan, and Nivethida Thirugnanasambandam</p>
       <p class="affiliation">Human Motor Neurophysiology and Neuromodulation Lab<br>Department of Biosciences and Bioengineering · Koita Centre for Digital Health<br>Indian Institute of Technology Bombay</p>
-      <div class="actions"><a class="button primary" href="/paper/published-paper.pdf">Read the paper</a><a class="button" href="https://github.com/sainathmurali/gbci2026/tree/main/analysis">Get the code</a><a class="text-link" href="/poster.html">Explore the interactive poster</a></div>
-      <a class="doi" href="https://doi.org/10.3217/978-3-99161-093-9-097">doi:10.3217/978-3-99161-093-9-097</a>
-      <div class="study-facts"><div><strong>44</strong><span>participants in the neural cohort</span></div><div><strong>5</strong><span>runs per participant</span></div><div><strong>6</strong><span>fixed frequency bands</span></div><div><strong>3</strong><span>families of neural metrics</span></div></div>
+      <div class="actions">
+        <a class="button primary" href="/paper/published-paper.pdf">Read the paper <span>(PDF)</span></a>
+        <a class="button" href="/poster.html">Interactive poster</a>
+        <a class="button" href="https://github.com/sainathmurali/gbci2026/tree/main/analysis">Analysis code</a>
+      </div>
+      <p class="doi"><a href="https://doi.org/10.3217/978-3-99161-093-9-097">DOI 10.3217/978-3-99161-093-9-097</a></p>
     </section>
-    <section class="section study" id="study">
-      <div class="section-heading"><p class="eyebrow">THE STUDY</p><h2>What changes when someone learns motor imagery?</h2></div>
-      <div class="study-copy"><p>Successful motor imagery requires more than separating left- and right-hand activity. Neural patterns also need to be consistent within a task and distinguishable from the resting baseline.</p><p>Using the public Cho et al. EEG dataset, we studied how covariance-based Riemannian metrics relate to participants’ self-reported performance over five training runs. Participants were grouped by whether their expected performance improved, remained unchanged, or worsened.</p><p>The results describe associations in an existing dataset. They motivate future neurofeedback work; the paper does not test a new neurofeedback intervention.</p></div>
-      <div class="metric-grid"><article><span class="metric-symbol">A ↔ B</span><h3>Class distinctiveness</h3><p>How separated are the left- and right-hand imagery representations?</p></article><article><span class="metric-symbol">A ↔ Rest</span><h3>Rest distinctiveness</h3><p>How separated is each imagery class from its pre-cue baseline?</p></article><article><span class="metric-symbol">1 / (1 + σ)</span><h3>Class stability</h3><p>How consistently does the participant reproduce a class’s neural pattern?</p></article></div>
+    <section class="section" id="study">
+      <h2>About the study</h2>
+      <div class="reading">
+        <p>In motor imagery BCI studies, a common question is how well EEG can distinguish imagined left-hand movement from imagined right-hand movement. We also asked how consistent the EEG patterns are across trials and how much they differ from the resting EEG just before the cue.</p>
+        <p>We used public EEG data from 44 participants who completed five runs. We grouped participants by how their expected accuracy changed across runs. In the group that reported improvement, imagined movements tended to become easier to distinguish from rest. In the group that reported worsening, that separation generally declined, even as left–right separation and stability increased slightly.</p>
+        <p>These are associations in an existing dataset. We did not test a new neurofeedback intervention.</p>
+      </div>
+      <dl class="metrics">
+        <div><dt>Class distinctiveness</dt><dd>Separation between left- and right-hand imagery.</dd></div>
+        <div><dt>Rest distinctiveness</dt><dd>Separation between each imagery condition and its pre-cue baseline.</dd></div>
+        <div><dt>Class stability</dt><dd>Consistency of the EEG patterns across trials of the same imagery condition.</dd></div>
+      </dl>
     </section>
-    <section class="section results" id="figures">
-      <div class="section-heading"><p class="eyebrow">RESULTS &amp; REPRODUCTION</p><h2>From behavior to neural trajectories.</h2><p>Open each figure at full resolution. The code links identify the corresponding analysis.</p></div>
+    <section class="section" id="figures">
+      <h2>Figures</h2>
+      <p>Select a figure to open it at full size.</p>
       <div class="figure-grid">
-        <article class="figure-card"><a href="/assets/figures/fig1.jpg"><img src="/assets/figures/fig1.jpg" alt="Behavioral learning groups and imagery difficulty across runs" loading="lazy"></a><div><h3>Behavior and perceived difficulty</h3><p>The release documents the 44-person neural and 49-person questionnaire cohorts.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py">Behavioral analysis code</a></div></article>
-        <article class="figure-card"><a href="/assets/figures/fig2.jpg"><img src="/assets/figures/fig2.jpg" alt="Run-wise broadband metric changes relative to the first run" loading="lazy"></a><div><h3>Neural adaptation across runs</h3><p>Within-subject changes from run 1, summarized by group medians with SEM.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py">Trajectory analysis code</a></div></article>
-        <article class="figure-card"><a href="/assets/figures/fig3.jpg"><img src="/assets/figures/fig3.jpg" alt="Frequency-specific neural metric and performance correlations" loading="lazy"></a><div><h3>Frequency-specific relationships</h3><p>Spearman correlations across bands, metrics and training runs.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py">Correlation analysis code</a></div></article>
-        <article class="figure-card"><a href="/assets/figures/fig4.jpg"><img src="/assets/figures/fig4.jpg" alt="Group differences in neural metric slopes" loading="lazy"></a><div><h3>Differences in neural trends</h3><p>Permutation Kruskal–Wallis and Holm-adjusted pairwise comparisons.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/legacy_slopes.py">Slope calculation code</a></div></article>
-        <article class="figure-card"><a href="/assets/figures/fig5.jpg"><img src="/assets/figures/fig5.jpg" alt="One-versus-rest effect sizes distinguishing behavioral groups" loading="lazy"></a><div><h3>Neural signatures by group</h3><p>Signed Cohen’s d compares each group with the remaining participants.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py">Effect-size analysis code</a></div></article>
-        <article class="figure-card"><a href="/assets/figures/fig6.jpg"><img src="/assets/figures/fig6.jpg" alt="MDM accuracy and its relationship to behavioral learning slope" loading="lazy"></a><div><h3>Classifier control</h3><p>Saved MDM accuracies reproduce Pearson r = 0.321, p = 0.034.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/benchmark_mdm.py">MDM benchmark code</a></div></article>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig1.jpg"><img src="/assets/figures/fig1.jpg" alt="Open Figure 1: Self-reported performance and imagery difficulty" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 1</span><h3>Self-reported performance and imagery difficulty</h3><p>How participants rated their performance and task difficulty across runs. The questionnaire figure includes 49 participants, while the EEG analysis includes 44.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py" aria-label="View code for Figure 1">View code</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig2.jpg"><img src="/assets/figures/fig2.jpg" alt="Open Figure 2: Broadband EEG measures across runs" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 2</span><h3>Broadband EEG measures across runs</h3><p>Changes relative to each participant’s first run, summarized as group medians with standard errors.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py" aria-label="View code for Figure 2">View code</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig3.jpg"><img src="/assets/figures/fig3.jpg" alt="Open Figure 3: Correlations by frequency band" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 3</span><h3>Correlations by frequency band</h3><p>Spearman correlations between EEG measures and self-reported performance, shown by band and run.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py" aria-label="View code for Figure 3">View code</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig4.jpg"><img src="/assets/figures/fig4.jpg" alt="Open Figure 4: Group differences in EEG trends" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 4</span><h3>Group differences in EEG trends</h3><p>We compared run-to-run slopes using a permutation Kruskal–Wallis test and Holm-adjusted pairwise comparisons.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/legacy_slopes.py" aria-label="View code for Figure 4">View code</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig5.jpg"><img src="/assets/figures/fig5.jpg" alt="Open Figure 5: Effect sizes by group" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 5</span><h3>Effect sizes by group</h3><p>Signed Cohen’s d compares each group with the other participants.</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/gbci/paper.py" aria-label="View code for Figure 5">View code</a></figcaption>
+        </figure>
+        <figure>
+          <a class="figure-image" href="/assets/figures/fig6.jpg"><img src="/assets/figures/fig6.jpg" alt="Open Figure 6: Classifier accuracy and self-reported improvement" loading="lazy" decoding="async"></a>
+          <figcaption><span class="figure-number">Figure 6</span><h3>Classifier accuracy and self-reported improvement</h3><p>Higher classifier accuracy was associated with steeper self-reported improvement (r = 0.321, p = 0.034).</p><a href="https://github.com/sainathmurali/gbci2026/blob/main/analysis/benchmark_mdm.py" aria-label="View code for Figure 6">View code</a></figcaption>
+        </figure>
       </div>
     </section>
-    <section class="section code" id="code">
-      <div class="section-heading"><p class="eyebrow">REPRODUCE THE ANALYSES</p><h2>Code, data tables, and an audit trail.</h2><p>The derived-table workflow regenerates the figure analyses without downloading raw EEG, and checks the saved correlations, slopes, and effect sizes.</p></div>
-      <div class="code-layout"><div class="terminal"><div class="terminal-label">TERMINAL · PYTHON 3.12</div><pre><code>git clone https://github.com/sainathmurali/gbci2026.git
+    <section class="section" id="code">
+      <h2>Reproduce the analyses</h2>
+      <p class="reading">Use Python 3.12. The repository includes the derived tables needed to regenerate the six figures without downloading raw EEG.</p>
+      <div class="code-layout">
+        <pre tabindex="0" aria-label="Commands to reproduce the analyses"><code>git clone https://github.com/sainathmurali/gbci2026.git
 cd gbci2026
 python -m venv .venv
-# Activate .venv, then:
+# Activate the virtual environment, then run:
 python -m pip install -r analysis/requirements.txt
-python analysis/reproduce.py</code></pre></div><div class="code-links"><a href="https://github.com/sainathmurali/gbci2026/tree/main/analysis">Analysis source &amp; tests<span>Run-level metrics, statistics and plotting</span></a><a href="https://github.com/sainathmurali/gbci2026/blob/main/docs/CODE_MAP.md">Figure-to-code map<span>Original scripts and maintained entry points</span></a><a href="https://github.com/sainathmurali/gbci2026/tree/main/analysis/data/derived">Derived tables<span>Anonymized inputs and historical outputs</span></a><a href="https://github.com/sainathmurali/gbci2026/blob/main/docs/REPRODUCIBILITY.md">Reproducibility notes<span>Cohorts, preprocessing and statistical definitions</span></a></div></div>
-      <aside class="method-note"><strong>Scope of the release.</strong> The paper analyzes run-level metrics using paired pre-cue rest. Later trialwise feedback work is retained in the source archive and documented as an extension. Historical outputs and regenerated seeded permutation results are labeled separately.</aside>
+python analysis/reproduce.py</code></pre>
+        <ul class="link-list">
+          <li><a href="https://github.com/sainathmurali/gbci2026/tree/main/analysis">Analysis code and tests</a></li>
+          <li><a href="https://github.com/sainathmurali/gbci2026/blob/main/docs/CODE_MAP.md">Figure-to-code map</a></li>
+          <li><a href="https://github.com/sainathmurali/gbci2026/tree/main/analysis/data/derived">Derived tables</a></li>
+          <li><a href="https://github.com/sainathmurali/gbci2026/blob/main/docs/REPRODUCIBILITY.md">Reproducibility notes</a></li>
+        </ul>
+      </div>
+      <p class="reading note">The paper uses run-level measures with a pre-cue rest period paired to each trial. The later trial-by-trial feedback work is documented separately.</p>
     </section>
-    <section class="section resources" id="materials">
-      <div class="section-heading"><p class="eyebrow">MATERIALS</p><h2>The paper and the conference record.</h2></div>
-      <div class="resource-grid"><a href="/paper/published-paper.pdf"><strong>Published paper</strong><span>Conference version · PDF · CC BY 4.0</span></a><a href="https://doi.org/10.3217/978-3-99161-093-9-097"><strong>Publisher record</strong><span>Article DOI and publication details</span></a><a href="https://doi.org/10.3217/978-3-99161-093-9"><strong>Conference proceedings</strong><span>10th Graz BCI Conference · Science or Application?</span></a><a href="/assets/poster.pdf"><strong>Conference poster</strong><span>Presentation #105 · PDF</span></a><a href="https://doi.org/10.1093/gigascience/gix034"><strong>Original dataset paper</strong><span>Cho et al. · GigaScience · 2017</span></a><a href="https://github.com/sainathmurali/gbci2026/issues"><strong>Questions &amp; code issues</strong><span>Discuss reproduction in the repository</span></a></div>
+    <section class="section" id="materials">
+      <h2>Additional materials</h2>
+      <ul class="link-list materials">
+        <li><a href="https://doi.org/10.3217/978-3-99161-093-9-097">Publisher record</a></li>
+        <li><a href="https://www.tugraz-verlag.at/en/gesamtverzeichnis/informatik-und-biomedizinische-technik/proceedings-of-the-10th-graz-brain-computer-interface-conference-2026-ebook/">Conference proceedings</a></li>
+        <li><a href="/assets/poster.pdf">Conference poster (PDF)</a></li>
+        <li><a href="https://doi.org/10.1093/gigascience/gix034">Original EEG dataset paper</a></li>
+      </ul>
     </section>
-    <section class="section citation" id="cite">
-      <div class="section-heading"><p class="eyebrow">CITATION</p><h2>Cite this work.</h2><p>Murali, S., Sudeep, A., Lakshminarayanan, R., &amp; Thirugnanasambandam, N. (2026). Beyond Hemispheric Laterality: Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training. In <em>Proceedings of the 10th Graz Brain-Computer Interface Conference 2026</em> (pp. 565–570). Verlag der Technischen Universität Graz.</p></div>
-      <div class="citation-toolbar"><a href="/paper/citation.bib" download>Download BibTeX</a><button type="button" id="copy-citation">Copy BibTeX</button><span id="copy-status" role="status" aria-live="polite"></span></div>
-      <pre id="bibtex"><code>@inproceedings{murali2026beyond,
-  title = {Beyond Hemispheric Laterality: Riemannian Metrics as
-           Markers of Motor Imagery Performance in BCI Training},
-  author = {Murali, Sainath and Sudeep, Aryan and
-            Lakshminarayanan, Raghavendran and
-            Thirugnanasambandam, Nivethida},
-  booktitle = {Proceedings of the 10th Graz Brain-Computer
-               Interface Conference 2026},
-  pages = {565--570}, year = {2026},
-  publisher = {Verlag der Technischen Universit\"at Graz},
-  doi = {10.3217/978-3-99161-093-9-097}
+    <section class="section" id="cite">
+      <h2>Citation</h2>
+      <p class="reading">Murali, S., Sudeep, A., Lakshminarayanan, R., &amp; Thirugnanasambandam, N. (2026). Beyond Hemispheric Laterality: Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training. In <cite>Proceedings of the 10th Graz Brain-Computer Interface Conference 2026</cite> (pp. 565–570), Verlag der Technischen Universität Graz.</p>
+      <div class="citation-toolbar">
+        <a href="/paper/citation.bib" download>Download BibTeX</a>
+        <button class="button" type="button" id="copy-citation">Copy BibTeX</button>
+        <span id="copy-status" role="status" aria-live="polite"></span>
+      </div>
+      <pre id="bibtex" tabindex="0" aria-label="BibTeX citation"><code>@inproceedings{murali2026beyond,
+  title = {Beyond Hemispheric Laterality: Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training},
+  author = {Murali, Sainath and Sudeep, Aryan and Lakshminarayanan, Raghavendran and Thirugnanasambandam, Nivethida},
+  booktitle = {Proceedings of the 10th Graz Brain-Computer Interface Conference 2026: Science or Application?},
+  editor = {M{\"u}ller-Putz, Gernot and Kostoglou, Kyriaki and Oberndorfer, Markus E. and Wriessnegger, Selina C.},
+  pages = {565--570},
+  year = {2026},
+  publisher = {Verlag der Technischen Universit{\"a}t Graz},
+  isbn = {978-3-99161-093-9},
+  doi = {10.3217/978-3-99161-093-9-097},
+  url = {https://repository.tugraz.at/catalogue/4jtc2-4db59}
 }</code></pre>
     </section>
   </main>
-  <footer><div><strong>HMNN Lab · IIT Bombay</strong><p>Human Motor Neurophysiology and Neuromodulation</p></div><div><a href="https://github.com/sainathmurali/gbci2026">GitHub repository</a><a href="mailto:nivethida.t@iitb.ac.in">Corresponding author</a><a href="/poster.html">Interactive poster</a></div><p class="license">Paper: CC BY 4.0, except third-party material noted otherwise. Code: MIT. Dataset: original source terms apply.</p></footer>
+  <footer class="site-footer wrap">
+    <p><strong>HMNN Lab · IIT Bombay</strong><br>Human Motor Neurophysiology and Neuromodulation</p>
+    <div class="footer-links"><a href="https://github.com/sainathmurali/gbci2026">GitHub</a><a href="https://github.com/sainathmurali/gbci2026/issues">Report an issue</a><a href="mailto:nivethida.t@iitb.ac.in">Corresponding author</a></div>
+    <p class="license">Paper: CC BY 4.0, except third-party material noted otherwise. Code: MIT. Original dataset terms apply.</p>
+  </footer>
 </body>
 </html>
