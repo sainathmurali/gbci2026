@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the conference paper below."
+type: software
+title: "Beyond Hemispheric Laterality: paper analyses and poster companion"
+version: 2.0.0
+date-released: "2026-12-08"
+url: "https://github.com/sainathmurali/gbci2026"
+license: MIT
+authors:
+  - family-names: Murali
+    given-names: Sainath
+  - family-names: Sudeep
+    given-names: Aryan
+  - family-names: Lakshminarayanan
+    given-names: Raghavendran
+  - family-names: Thirugnanasambandam
+    given-names: Nivethida
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Hemispheric Laterality: Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training"
+  authors:
+    - family-names: Murali
+      given-names: Sainath
+    - family-names: Sudeep
+      given-names: Aryan
+    - family-names: Lakshminarayanan
+      given-names: Raghavendran
+    - family-names: Thirugnanasambandam
+      given-names: Nivethida
+  collection-title: "Proceedings of the 10th Graz Brain-Computer Interface Conference 2026: Science or Application?"
+  publisher:
+    name: "Verlag der Technischen Universität Graz"
+  year: 2026
+  start: "565"
+  end: "570"
+  doi: "10.3217/978-3-99161-093-9-097"
+  isbn: "978-3-99161-093-9"
