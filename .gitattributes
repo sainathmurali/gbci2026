@@ -1,9 +1,0 @@
-* text=auto
-*.pdf binary
-*.png binary
-*.jpg binary
-*.jpeg binary
-# Preserve the exact bytes of archived source and hashed historical inputs.
-analysis/legacy/** -text -whitespace
-analysis/data/derived/** -text
-analysis/gbci/legacy_slopes.py -text -whitespace

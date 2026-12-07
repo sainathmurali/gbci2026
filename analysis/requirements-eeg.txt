@@ -1,8 +1,0 @@
--r requirements.txt
-mne==1.9.0
-pyprep==0.4.3
-asrpy==0.0.3
-mne-icalabel[onnx]==0.7.0
-joblib==1.4.2
-openpyxl==3.1.5
-tqdm>=4.66,<5

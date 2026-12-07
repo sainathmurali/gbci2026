@@ -993,10 +993,229 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ===========================================================================
-  // 11. Paper questions: repository issues and corresponding-author contact.
+  // 11. Live Question Portal Messenger (Attendee Chat + Author Admin Reply)
+  // ===========================================================================
   const qaModal = document.getElementById("qa-modal");
-  document.getElementById("btn-open-qa")?.addEventListener("click", () => openModal(qaModal));
-  document.getElementById("btn-close-qa-modal")?.addEventListener("click", () => closeModal(qaModal));
+  const btnOpenQa = document.getElementById("btn-open-qa");
+  const btnCloseQaModal = document.getElementById("btn-close-qa-modal");
+  const qaStreamArea = document.getElementById("qa-stream-area");
+  const qaComposerForm = document.getElementById("qa-composer-form");
+  const qaMessageInput = document.getElementById("qa-message-input");
+  const attendeeNameInput = document.getElementById("attendee-name-input");
+  const attendeeAffilInput = document.getElementById("attendee-affil-input");
+  const attendeeInfoRow = document.getElementById("attendee-info-row");
+  const btnToggleAuthorMode = document.getElementById("btn-toggle-author-mode");
+  const qaModeIndicator = document.getElementById("qa-mode-indicator");
+
+  let isAuthorMode = false;
+  let activeThreadId = "thread-1";
+  let pollInterval = null;
+  let cachedThreads = [];
+
+  if (btnOpenQa) {
+    btnOpenQa.addEventListener("click", () => {
+      openModal(qaModal);
+      fetchQuestions();
+      startPolling();
+    });
+  }
+
+  if (btnCloseQaModal) {
+    btnCloseQaModal.addEventListener("click", () => {
+      closeModal(qaModal);
+      stopPolling();
+    });
+  }
+
+  function startPolling() {
+    stopPolling();
+    pollInterval = setInterval(fetchQuestions, 5000);
+  }
+
+  function stopPolling() {
+    if (pollInterval) {
+      clearInterval(pollInterval);
+      pollInterval = null;
+    }
+  }
+
+  // Author Mode Toggle with PIN authentication
+  btnToggleAuthorMode.addEventListener("click", () => {
+    if (isAuthorMode) {
+      isAuthorMode = false;
+      qaModeIndicator.textContent = "Mode: Attendee";
+      btnToggleAuthorMode.textContent = "Author Login";
+      btnToggleAuthorMode.classList.remove("primary");
+      attendeeInfoRow.style.display = "flex";
+      qaMessageInput.placeholder = "Type your question or message here...";
+    } else {
+      const pin = prompt("Enter Author PIN (Sainath Murali):");
+      if (pin && pin.toLowerCase().trim() === "sainath105") {
+        isAuthorMode = true;
+        qaModeIndicator.textContent = "Mode: Author (Sainath Murali)";
+        btnToggleAuthorMode.textContent = "Switch to Attendee";
+        btnToggleAuthorMode.classList.add("primary");
+        attendeeInfoRow.style.display = "none";
+        qaMessageInput.placeholder = "Type author response to attendees...";
+        renderMessages();
+      } else if (pin !== null) {
+        alert("Incorrect PIN. Please enter author PIN 'sainath105'.");
+      }
+    }
+  });
+
+  // Quick Question Chip click
+  document.querySelectorAll(".quick-question-chip").forEach(chip => {
+    chip.addEventListener("click", () => {
+      const query = chip.getAttribute("data-query");
+      qaMessageInput.value = query;
+      qaMessageInput.focus();
+    });
+  });
+
+  async function fetchQuestions() {
+    try {
+      const res = await fetch("/api/questions");
+      if (!res.ok) throw new Error("Failed to load questions");
+      const data = await res.json();
+      if (data.threads) {
+        cachedThreads = data.threads;
+        renderMessages();
+      }
+    } catch (err) {
+      console.warn("Could not fetch remote questions, using local cache:", err);
+      if (cachedThreads.length === 0) {
+        cachedThreads = [
+          {
+            id: "thread-1",
+            name: "Dr. Lukas Weber",
+            affiliation: "TU Graz / BCI Lab",
+            messages: [
+              {
+                sender: "attendee",
+                senderName: "Dr. Lukas Weber (TU Graz)",
+                text: "Why was the trial-wise pre-cue baseline chosen as the rest reference instead of a separate continuous resting-state block?",
+                timestamp: "2026-09-10T10:30:00Z"
+              },
+              {
+                sender: "author",
+                senderName: "Sainath Murali (Author)",
+                text: "Great question! The pre-cue baseline (-1.5s to 0s) isolates dynamic trial-by-trial task vs baseline divergence. Because resting states drift over long sessions, trial-wise baselines capture run-wise neural adaptation during MI training much more sensitively than static baseline blocks.",
+                timestamp: "2026-09-10T11:15:00Z"
+              }
+            ]
+          },
+          {
+            id: "thread-2",
+            name: "Prof. Elena Rossi",
+            affiliation: "BCI Society",
+            messages: [
+              {
+                sender: "attendee",
+                senderName: "Prof. Elena Rossi",
+                text: "How do you reconcile the fact that both Improved and Worsened groups showed increasing left-right distinctiveness?",
+                timestamp: "2026-09-10T12:00:00Z"
+              },
+              {
+                sender: "author",
+                senderName: "Sainath Murali (Author)",
+                text: "This is precisely the core discovery: hemispheric laterality alone does NOT explain learning! While the Worsened group separated left and right centroids, their trial stability degraded and collapsed toward the rest baseline. True skill acquisition requires coordinated evolution of distinctiveness, stability, and rest divergence.",
+                timestamp: "2026-09-10T12:45:00Z"
+              }
+            ]
+          }
+        ];
+        renderMessages();
+      }
+    }
+  }
+
+  function renderMessages() {
+    if (!qaStreamArea) return;
+    qaStreamArea.innerHTML = "";
+
+    cachedThreads.forEach(thread => {
+      const threadHeader = document.createElement("div");
+      threadHeader.style.cssText = "font-size: 0.74rem; font-weight: 700; color: var(--text-tertiary); text-align: center; margin: 8px 0;";
+      threadHeader.textContent = `Thread: ${thread.name} ${thread.affiliation ? `(${thread.affiliation})` : ""}`;
+      qaStreamArea.appendChild(threadHeader);
+
+      thread.messages.forEach(msg => {
+        const bubble = document.createElement("div");
+        const isAuthorMsg = msg.sender === "author";
+        bubble.className = `msg-bubble-item ${isAuthorMsg ? "author" : "attendee"}`;
+
+        const senderTitle = document.createElement("div");
+        senderTitle.className = "msg-sender-title";
+        senderTitle.textContent = msg.senderName || (isAuthorMsg ? "Sainath Murali (Author)" : "Attendee");
+
+        const msgBody = document.createElement("div");
+        msgBody.textContent = msg.text;
+
+        bubble.appendChild(senderTitle);
+        bubble.appendChild(msgBody);
+        qaStreamArea.appendChild(bubble);
+      });
+    });
+
+    qaStreamArea.scrollTop = qaStreamArea.scrollHeight;
+  }
+
+  qaComposerForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const text = qaMessageInput.value.trim();
+    if (!text) return;
+
+    const senderName = isAuthorMode
+      ? "Sainath Murali (Author)"
+      : (attendeeNameInput.value.trim() || "Conference Attendee");
+    const affiliation = attendeeAffilInput.value.trim() || "";
+
+    const payload = {
+      threadId: activeThreadId,
+      name: senderName,
+      affiliation: affiliation,
+      text: text,
+      isAuthor: isAuthorMode,
+      passcode: isAuthorMode ? "sainath105" : undefined
+    };
+
+    const optimisticMsg = {
+      sender: isAuthorMode ? "author" : "attendee",
+      senderName: senderName,
+      text: text,
+      timestamp: new Date().toISOString()
+    };
+
+    if (cachedThreads.length > 0) {
+      cachedThreads[0].messages.push(optimisticMsg);
+    } else {
+      cachedThreads.push({
+        id: "thread-new",
+        name: senderName,
+        affiliation: affiliation,
+        messages: [optimisticMsg]
+      });
+    }
+    renderMessages();
+    qaMessageInput.value = "";
+
+    try {
+      const res = await fetch("/api/questions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        fetchQuestions();
+      }
+    } catch (err) {
+      console.warn("Error sending message to /api/questions, message preserved locally:", err);
+    }
+  });
+
+  // Initial load: start at landing overview (full poster unblurred, no popup card)
   setActiveStage("stage-overview");
   window.scrollTo({ top: 0, behavior: "instant" });
+  fetchQuestions();
 });

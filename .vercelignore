@@ -1,6 +1,0 @@
-analysis/
-docs/
-.github/
-.venv/
-__pycache__/
-*.zip
