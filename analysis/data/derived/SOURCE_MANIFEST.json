@@ -1,0 +1,39 @@
+[
+  {
+    "file": "runwise_metrics.csv",
+    "source": "Project_Revamp/results/trialwise_rest/complete_dataset_with_behavioral_and_fits.csv",
+    "sha256": "95d4b8ed9fecc023890774f1f463cc4d617986009c1662030a947694ae460375"
+  },
+  {
+    "file": "published_subject_slopes.csv",
+    "source": "Project_Revamp/results/trialwise_rest/explanation/subject_metric_slopes.csv",
+    "sha256": "c115cea466d34dffd17e47604107175763388c9cb0b2c694abd38c19da051ab0"
+  },
+  {
+    "file": "published_group_statistics.csv",
+    "source": "Project_Revamp/results/trialwise_rest/explanation/metric_slope_statistics.csv",
+    "sha256": "2f3d4a5eb00d37de7ba02e33a69f4fe0a232f52d48834f0ab034538bc2c5ebfe"
+  },
+  {
+    "file": "published_ovr_effects.csv",
+    "source": "Project_Revamp/results/trialwise_rest/explanation/metric_slope_signatures_ovr.csv",
+    "sha256": "a6715d2c1df73cccec34ab94b532b6bff5efae6019b3866aa9dfd0106a6670aa"
+  },
+  {
+    "file": "classifier_results.csv",
+    "source": "Project_Revamp/results/moabb_benchmark/classification_results.csv",
+    "sha256": "fe31b5653875b2e408e2b7be5fd3a16b00e15853aa6f32e8274236eb3f2fea02"
+  },
+  {
+    "file": "published_correlations.csv",
+    "source": "Project_Revamp/results/trialwise_rest/correlation_stats.csv",
+    "sha256": "d0232b9c4a2e4574ebbceb4cabac39551a9478e02da6f1f2442e10796c476be6"
+  },
+  {
+    "file": "questionnaire.csv",
+    "source": "dataset/Questionnaire_results_of_52_subjects.xlsx",
+    "source_sha256": "7654af26db75fe758e43a8b152d73b38d4bc3b4f321c2770122c0ea31a86ff9d",
+    "transformation": "calculate_difficulty_index.load_behavioral_data + calculate_categories; excludes S17/S34; tidy per-subject per-run public questionnaire",
+    "sha256": "a76c0a94512e139318b8e41771664025ad335c1da779fc43ae849b596bf0f9e2"
+  }
+]

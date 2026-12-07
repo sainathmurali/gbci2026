@@ -1,0 +1,56 @@
+{
+  "doi": "10.3217/978-3-99161-093-9-097",
+  "titles": [
+    {
+      "title": "Beyond Hemispheric Laterality: Riemannian Metrics as Markers of Motor Imagery Performance in BCI Training"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Murali, Sainath",
+      "affiliation": [],
+      "nameIdentifiers": []
+    },
+    {
+      "name": "Sudeep, Aryan",
+      "affiliation": [],
+      "nameIdentifiers": []
+    },
+    {
+      "name": "Lakshminarayanan, Raghavendran",
+      "affiliation": [],
+      "nameIdentifiers": []
+    },
+    {
+      "name": "Thirugnanasambandam, Nivethida",
+      "affiliation": [],
+      "nameIdentifiers": []
+    }
+  ],
+  "publisher": "Verlag der Technischen Universität Graz",
+  "publicationYear": 2026,
+  "url": "https://repository.tugraz.at/catalogue/4jtc2-4db59",
+  "relatedIdentifiers": [
+    {
+      "relationType": "IsPartOf",
+      "relatedIdentifier": "978-3-99161-093-9",
+      "relatedIdentifierType": "ISBN"
+    }
+  ],
+  "descriptions": [
+    {
+      "description": "A major challenge in motor imagery based brain-computer interfaces (MI-BCIs) is BCI illiteracy, where many users fail to achieve reliable control despite training. Most MI-BCI decoding approaches rely heavily on hemispheric laterality of sensorimotor rhythms, overlooking a key aspect of BCI learning - the user’s ability to generate distinct and stable neural representations during MI. Here, we aimed to identify a quantifiable neural marker of MI by examining whether neural dynamics captured by Riemannian geometry–based EEG metrics relate to users’ self-reported MI performance across runs. Participants were categorized as Improved, Worsened, or Unchanged based on perceived BCI accuracy across multiple runs, and three covariance-based metrics - class stability, class distinctiveness, and rest distinctiveness were estimated. Our results show that these metrics are modulated differently across participant groups, suggesting that MI decoding reflects multidimensional neural dynamics beyond hemispheric laterality and that Riemannian metrics may help assess an individual’s ability to generate effective MI signals for BCI control.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "proceedings_title": "Proceedings of the 10th Graz Brain-Computer Interface Conference 2026: Science or Application?",
+  "proceedings_doi": "10.3217/978-3-99161-093-9",
+  "conference_url": "https://www.tugraz.at/institute/ine/graz-bci-conferences/10th-graz-bci-conference-2026/",
+  "metadata_source": "https://api.datacite.org/dois/10.3217/978-3-99161-093-9-097",
+  "pdf_source": "https://repository.tugraz.at/publications/marc21/4jtc2-4db59/files/10th_bci_conf_097.pdf?download=1",
+  "pdf_sha256": "940a08c72b08e8b073bfc7ac87c2ccbc16315a7f43f3c3dd80717522bf5eb90a",
+  "verified_on": "2026-12-08",
+  "pages": "565-570",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/"
+}
