@@ -43,6 +43,14 @@ h1 { font-size: clamp(2.55rem, 6.5vw, 4.75rem); line-height: 1.03; letter-spacin
 .button:hover { background: var(--soft); }
 .button.primary { color: white; background: var(--accent); border-color: var(--accent); }
 .button.primary:hover { background: #104238; }
+.button.portfolio-link {
+  color: #4c2d07;
+  background: #fff0cc;
+  border-color: #a97724;
+  box-shadow: 0 0 12px rgb(219 150 38 / 24%);
+}
+.button.portfolio-link:hover { background: #ffe3a7; }
+.button.portfolio-link:focus-visible { outline-color: #8a5914; }
 .button span { font-size: .82em; font-weight: 500; }
 .doi { margin: 0; overflow-wrap: anywhere; }
 
